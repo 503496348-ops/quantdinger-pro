@@ -279,7 +279,7 @@ def _validate_indicator_code_internal(code: str, user_params: Dict[str, Any] | N
         return {
             "success": False,
             "msg": (
-                "Missing execution columns. New QuantDinger indicator scripts must define "
+                "Missing execution columns. New 深度方略-Pro indicator scripts must define "
                 "df['open_long'], df['close_long'], df['open_short'], and df['close_short'] "
                 "as boolean columns. output['signals'] is chart-only and cannot place orders."
             ),
@@ -875,10 +875,10 @@ def ai_generate():
             headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"},
         )
 
-    # QuantDinger indicator IDE: chart render + backtest; must pass server verify-code + safe_exec rules.
+    # 深度方略-Pro indicator IDE: chart render + backtest; must pass server verify-code + safe_exec rules.
     SYSTEM_PROMPT = """# Role
 
-You write production-ready **QuantDinger** indicator scripts: Python that runs in the Indicator IDE, renders on the K-line chart, and drives **backtest entries/exits** via boolean signals. Code must be syntactically valid, safe for the host sandbox, and match the exact I/O contract below.
+You write production-ready **深度方略-Pro** indicator scripts: Python that runs in the Indicator IDE, renders on the K-line chart, and drives **backtest entries/exits** via boolean signals. Code must be syntactically valid, safe for the host sandbox, and match the exact I/O contract below.
 
 # Runtime (strict)
 
@@ -1090,11 +1090,11 @@ Return **only** valid Python source: **no** markdown fences, **no** ` ``` `, **n
         user_prompt = prompt
         if existing:
             user_prompt = (
-                "# Existing QuantDinger indicator code (migrate it to the four-way execution contract):\n\n```python\n"
+                "# Existing 深度方略-Pro indicator code (migrate it to the four-way execution contract):\n\n```python\n"
                 + existing.strip()
                 + "\n```\n\n# Change request:\n\n"
                 + prompt
-                + "\n\nReturn one full replacement script: same QuantDinger rules (my_indicator_name/description, df = df.copy(), declared @param values must be read via params.get(...), four-way execution columns, output dict with optional layers, list lengths == len(df)). "
+                + "\n\nReturn one full replacement script: same 深度方略-Pro rules (my_indicator_name/description, df = df.copy(), declared @param values must be read via params.get(...), four-way execution columns, output dict with optional layers, list lengths == len(df)). "
                 "For every declared @param, the params.get fallback default must exactly match the declared default. "
                 "Python only — no markdown, no prose outside the code."
             )
@@ -1170,7 +1170,7 @@ Return **only** valid Python source: **no** markdown fences, **no** ` ``` `, **n
 
         issues_text = _format_validation_issues(validation)
         repair_prompt = (
-            "You produced QuantDinger indicator code that failed automatic validation. "
+            "You produced 深度方略-Pro indicator code that failed automatic validation. "
             "Fix the code while preserving the user's trading idea and parameters. "
             "Return one full replacement script only.\n\n"
             f"# Original user request\n{prompt}\n\n"
@@ -1179,7 +1179,7 @@ Return **only** valid Python source: **no** markdown fences, **no** ` ``` `, **n
             + bad_code.strip()
             + "\n```\n\n"
             "# Repair requirements\n"
-            "- Keep QuantDinger indicator contract intact.\n"
+            "- Keep 深度方略-Pro indicator contract intact.\n"
             "- If code declares # @param, read each declared param via params.get(...), and the fallback default must exactly match the declared # @param default.\n"
             "- Ensure df['open_long'], df['close_long'], df['open_short'], and df['close_short'] are boolean Series.\n"
             "- Ensure output exists and all plot/signal data lengths equal len(df).\n"

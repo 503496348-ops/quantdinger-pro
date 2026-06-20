@@ -1,5 +1,5 @@
 """
-QuantDinger MCP server — exposes the Agent Gateway as MCP tools.
+深度方略-Pro MCP server — exposes the Agent Gateway as MCP tools.
 
 This is intentionally a thin wrapper:
   * REST stays the source of truth (`/api/agent/v1`).
@@ -126,7 +126,7 @@ def _unwrap(r: httpx.Response) -> Any:
 mcp = FastMCP(
     "quantdinger",
     instructions=(
-        "Tools for the QuantDinger self-hosted quant platform. "
+        "Tools for the 深度方略-Pro self-hosted quant platform. "
         "All tools are tenant-scoped via the configured agent token. "
         "Trading is intentionally NOT exposed via MCP; use the REST API for that. "
         "SECURITY: never log or paste the agent token; responses may include "
@@ -299,7 +299,7 @@ def stream_job_until_done(
 
 @mcp.tool()
 def get_indicator_authoring_contract() -> Any:
-    """Fetch QuantDinger indicator I/O contract + starter Python template.
+    """Fetch 深度方略-Pro indicator I/O contract + starter Python template.
 
     Call this BEFORE writing indicator code. The `code` field in backtests
     and strategies must be valid Python matching this contract — not natural

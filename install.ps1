@@ -1,18 +1,18 @@
-# QuantDinger interactive installer for Windows PowerShell.
+# 深度方略-Pro interactive installer for Windows PowerShell.
 #
 # Usage:
-#   irm https://raw.githubusercontent.com/brokermr810/QuantDinger/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/install.ps1 | iex
 #
 # Optional environment overrides:
 #   $env:QUANTDINGER_INSTALL_REF = "main"
-#   $env:QUANTDINGER_INSTALL_DIR = "C:\QuantDinger"
+#   $env:QUANTDINGER_INSTALL_DIR = "C:\深度方略-Pro"
 
 $ErrorActionPreference = "Stop"
 $ProgressPreference = "SilentlyContinue"
 
 $InstallDir = if ($env:QUANTDINGER_INSTALL_DIR) { $env:QUANTDINGER_INSTALL_DIR } else { Join-Path $HOME "quantdinger" }
 $InstallRef = if ($env:QUANTDINGER_INSTALL_REF) { $env:QUANTDINGER_INSTALL_REF } else { "main" }
-$GithubRaw = "https://raw.githubusercontent.com/brokermr810/QuantDinger/$InstallRef"
+$GithubRaw = "https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/$InstallRef"
 $ComposeFile = "docker-compose.yml"
 $BackendEnv = "backend.env"
 $RootEnv = ".env"
@@ -76,7 +76,7 @@ function Read-SecretPlain($Prompt) {
 }
 
 function Check-Prerequisites {
-    Write-Host "QuantDinger installer" -ForegroundColor Blue
+    Write-Host "深度方略-Pro installer" -ForegroundColor Blue
     Write-Host "Install directory: $InstallDir"
     Write-Host "Source ref: $InstallRef"
     Write-Host ""
@@ -211,7 +211,7 @@ function Wait-ForBackend {
 function Print-Summary {
     $apiPort = ($BackendPort -split ':')[-1]
     Write-Host ""
-    Write-Host "QuantDinger is ready." -ForegroundColor Green
+    Write-Host "深度方略-Pro is ready." -ForegroundColor Green
     Write-Host ""
     Write-Host "Web UI:      http://localhost:$FrontendPort"
     Write-Host "API:         http://127.0.0.1:$apiPort"

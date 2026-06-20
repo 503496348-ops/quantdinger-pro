@@ -19,7 +19,7 @@ class MetaConfig(type):
 
     @property
     def APP_NAME(cls):
-        return 'QuantDinger Python API'
+        return '深度方略-Pro Python API'
 
     @property
     def VERSION(cls):

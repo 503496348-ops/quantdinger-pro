@@ -1,9 +1,10 @@
 <div align="center">
-  <a href="https://github.com/brokermr810/QuantDinger">
-    <img src="docs/screenshots/logo.jpg" alt="QuantDinger Logo" width="220" height="220">
+  <a href="https://github.com/503496348-ops/quantdinger-pro">
+    <img src="docs/screenshots/logo.jpg" alt="深度方略-Pro Logo" width="220" height="220">
   </a>
 
-  <h1>QuantDinger</h1>
+  <h1>深度方略-Pro</h1>
+  <h3>by <strong>AtomCollide-智械工坊</strong></h3>
   <h3>The open-source AI infrastructure layer for quant trading</h3>
   <p><strong>Turn trading ideas into Python strategies, backtests, paper trading, and live execution - all in one self-hosted stack.</strong></p>
   <p><em>AI research -> Strategy code -> Backtest -> Paper/Live execution -> Monitoring</em></p>
@@ -32,29 +33,29 @@
       &nbsp;
       <a href="https://youtube.com/@quantdinger"><img src="https://img.shields.io/badge/YouTube-%40quantdinger-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
       &nbsp;
-      <a href="https://x.com/QuantDinger_EN"><img src="https://img.shields.io/badge/X-%40QuantDinger_EN-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+      <a href="https://x.com/深度方略-Pro_EN"><img src="https://img.shields.io/badge/X-%40深度方略-Pro_EN-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
     </p>
   </div>
 
   <p style="margin-top: 1.45rem; margin-bottom: 10px;">
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg?style=flat-square&logo=apache" alt="License"></a>
-    <img src="https://img.shields.io/github/v/release/brokermr810/QuantDinger?style=flat-square&color=orange&label=Version" alt="Version">
+    <img src="https://img.shields.io/github/v/release/503496348-ops/quantdinger-pro?style=flat-square&color=orange&label=Version" alt="Version">
     <img src="https://img.shields.io/badge/Python-3.10%2B%20%7C%20Docker%20image%203.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
     <img src="https://img.shields.io/badge/Docker-Compose%20Ready-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
     <img src="https://img.shields.io/badge/Frontend-Prebuilt-1f8b4c?style=flat-square" alt="Frontend">
     <img src="https://img.shields.io/badge/Agent%20Gateway-MCP%20Ready-6f42c1?style=flat-square" alt="Agent Gateway">
     <img src="https://img.shields.io/badge/PostgreSQL-16-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-    <img src="https://img.shields.io/github/stars/brokermr810/QuantDinger?style=flat-square&logo=github" alt="Stars">
-    <img src="https://img.shields.io/github/forks/brokermr810/QuantDinger?style=flat-square&logo=github&label=Forks" alt="Forks">
+    <img src="https://img.shields.io/github/stars/503496348-ops/quantdinger-pro?style=flat-square&logo=github" alt="Stars">
+    <img src="https://img.shields.io/github/forks/503496348-ops/quantdinger-pro?style=flat-square&logo=github&label=Forks" alt="Forks">
   </p>
   <p style="margin: 10px 0 12px;">
-    <a href="https://aws.amazon.com/marketplace/pp/prodview-naanrb7d2mbc6"><img src="https://img.shields.io/badge/AWS%20Marketplace-AMI%20%7C%20CentOS%209-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="QuantDinger on AWS Marketplace (ThinkCloud AMI)"></a>
+    <a href="https://aws.amazon.com/marketplace/pp/prodview-naanrb7d2mbc6"><img src="https://img.shields.io/badge/AWS%20Marketplace-AMI%20%7C%20CentOS%209-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="深度方略-Pro on AWS Marketplace (ThinkCloud AMI)"></a>
   </p>
   <p style="margin: 12px 0 10px;">
-    <a href="https://oosmetrics.com/repo/brokermr810/QuantDinger"><img src="https://api.oosmetrics.com/api/v1/badge/achievement/4991ab54-52d2-46d4-a03a-67b47b61ae4b.svg" alt="oosmetrics — Top 7 in Training by acceleration (2026-04-25)"></a>
+    <a href="https://oosmetrics.com/repo/503496348-ops/quantdinger-pro"><img src="https://api.oosmetrics.com/api/v1/badge/achievement/4991ab54-52d2-46d4-a03a-67b47b61ae4b.svg" alt="oosmetrics — Top 7 in Training by acceleration (2026-04-25)"></a>
   </p>
   <p style="margin-top: 14px;">
-    <a href="https://www.producthunt.com/products/quantdinger/launches/quantdinger?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-quantdinger" target="_blank" rel="noopener noreferrer"><img alt="QuantDinger - A local-first, open-source AI quant trading workspace | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1057439&amp;theme=light&amp;t=1777556016131"></a>
+    <a href="https://www.producthunt.com/products/quantdinger/launches/quantdinger?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-quantdinger" target="_blank" rel="noopener noreferrer"><img alt="深度方略-Pro - A local-first, open-source AI quant trading workspace | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1057439&amp;theme=light&amp;t=1777556016131"></a>
   </p>
 </div>
 
@@ -62,7 +63,7 @@
 
 ## Contents
 
-[Try in 2 minutes](#try-in-2-minutes) · [Why QuantDinger](#why-quantdinger) · [Safety model](#safety-model) · [Technical highlights](#technical-highlights) · [Repositories](#related-repositories) · [AI agents & MCP](#use-it-from-an-ai-agent-cursor--claude-code--codex--mcp) · [Overview](#product-overview) · [Features](#features-at-a-glance) · [Visual tour](#visual-tour) · [Architecture](#architecture) · [Install](#installation--first-time-setup-docker-compose) · [Docs](#documentation) · [FAQ](#faq) · [License](#license-and-commercial-terms)
+[Try in 2 minutes](#try-in-2-minutes) · [Why 深度方略-Pro](#why-quantdinger) · [Safety model](#safety-model) · [Technical highlights](#technical-highlights) · [Repositories](#related-repositories) · [AI agents & MCP](#use-it-from-an-ai-agent-cursor--claude-code--codex--mcp) · [Overview](#product-overview) · [Features](#features-at-a-glance) · [Visual tour](#visual-tour) · [Architecture](#architecture) · [Install](#installation--first-time-setup-docker-compose) · [Docs](#documentation) · [FAQ](#faq) · [License](#license-and-commercial-terms)
 
 ---
 
@@ -73,16 +74,16 @@
 **Prerequisites:** [Docker](https://docs.docker.com/get-docker/) with Compose v2 (Docker Desktop on Windows/macOS). **Node.js is not required.**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/brokermr810/QuantDinger/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/install.sh | bash
 ```
 
 Windows PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/brokermr810/QuantDinger/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/install.ps1 | iex
 ```
 
-Installs to `~/quantdinger` on Linux/macOS and `$HOME\quantdinger` on Windows by default. Override with `... | bash -s -- /opt/quantdinger` or `$env:QUANTDINGER_INSTALL_DIR="C:\QuantDinger"` before the PowerShell one-liner.
+Installs to `~/quantdinger` on Linux/macOS and `$HOME\quantdinger` on Windows by default. Override with `... | bash -s -- /opt/quantdinger` or `$env:QUANTDINGER_INSTALL_DIR="C:\深度方略-Pro"` before the PowerShell one-liner.
 
 Then open **`http://localhost:8888`** and sign in with the admin username/password you entered during installation.
 
@@ -92,8 +93,8 @@ Then open **`http://localhost:8888`** and sign in with the admin username/passwo
 **Windows (PowerShell)** - manual clone path:
 
 ```powershell
-git clone https://github.com/brokermr810/QuantDinger.git
-Set-Location QuantDinger
+git clone https://github.com/503496348-ops/quantdinger-pro.git
+Set-Location 深度方略-Pro
 Copy-Item backend_api_python\env.example -Destination backend_api_python\.env
 $key = & python -c "import secrets; print(secrets.token_hex(32))" 2>$null
 if (-not $key) { $key = & py -c "import secrets; print(secrets.token_hex(32))" 2>$null }
@@ -108,8 +109,8 @@ docker compose up -d
 **Standard clone (macOS / Linux):**
 
 ```bash
-git clone https://github.com/brokermr810/QuantDinger.git
-cd QuantDinger
+git clone https://github.com/503496348-ops/quantdinger-pro.git
+cd 深度方略-Pro
 cp backend_api_python/env.example backend_api_python/.env
 ./scripts/generate-secret-key.sh
 # Edit backend_api_python/.env before first start:
@@ -127,24 +128,24 @@ For step-by-step detail and troubleshooting, see **[Installation & first-time se
 
 ---
 
-## Why QuantDinger
+## Why 深度方略-Pro
 
-| Traditional workflow | QuantDinger |
+| Traditional workflow | 深度方略-Pro |
 |----------------------|-------------|
 | ChatGPT only generates code | Runs, backtests, and executes strategies in one stack |
 | TradingView + Jupyter + exchange bots are fragmented | One self-hosted stack from research to execution |
 | SaaS platforms hold API keys | User-owned deployment — your infra, your keys |
 | AI agents without scopes or audit | Scoped Agent Gateway, paper-only default, audit logs |
 
-QuantDinger is a **self-hosted, local-first** quantitative infrastructure layer — not a chatbot with a buy button. It unifies **multi-LLM research**, **Python-native strategy engines**, **server-side backtesting**, and **multi-broker live execution** (10+ crypto venues, IBKR, MT5, Alpaca) in one production-grade stack you fully control.
+深度方略-Pro is a **self-hosted, local-first** quantitative infrastructure layer — not a chatbot with a buy button. It unifies **multi-LLM research**, **Python-native strategy engines**, **server-side backtesting**, and **multi-broker live execution** (10+ crypto venues, IBKR, MT5, Alpaca) in one production-grade stack you fully control.
 
 ## Safety model
 
 - **Agent tokens are paper-only by default** — live trading requires explicit server-side unlock.
 - **Live execution requires explicit permission** — token scope + `AGENT_LIVE_TRADING_ENABLED` on self-hosted stacks.
-- **Exchange keys stay inside the user's own deployment** — not held by QuantDinger SaaS operators on self-hosted installs.
+- **Exchange keys stay inside the user's own deployment** — not held by 深度方略-Pro SaaS operators on self-hosted installs.
 - **Every agent call is audit-logged** — append-only audit trail for automation and compliance review.
-- **QuantDinger does not provide investment advice** — software for lawful research and execution only; you are responsible for compliance and risk.
+- **深度方略-Pro does not provide investment advice** — software for lawful research and execution only; you are responsible for compliance and risk.
 
 ## API documentation
 
@@ -158,18 +159,18 @@ QuantDinger is a **self-hosted, local-first** quantitative infrastructure layer 
 ---
 
 <div align="center">
-  <img src="docs/screenshots/ezgif.com-animated-gif-maker.gif" alt="QuantDinger quick demo: install, sign in, charting, AI analysis, and strategy workflow" width="920" style="border-radius: 12px; border: 1px solid #eaeef2;">
+  <img src="docs/screenshots/ezgif.com-animated-gif-maker.gif" alt="深度方略-Pro quick demo: install, sign in, charting, AI analysis, and strategy workflow" width="920" style="border-radius: 12px; border: 1px solid #eaeef2;">
   <p><sub><em>From zero to running stack — charting, AI research, and strategy workflow in minutes.</em></sub></p>
 </div>
 
 <div align="center">
-  <img src="docs/screenshots/architecture.png" alt="QuantDinger system architecture: Data Sources → Indicator / Signal / Strategy / Backtesting / AI Analysis layers → Execution, with the closed-loop quant workflow (Idea → Indicator → Strategy → Backtest → Optimize → Execute → Monitor)" width="960">
+  <img src="docs/screenshots/architecture.png" alt="深度方略-Pro system architecture: Data Sources → Indicator / Signal / Strategy / Backtesting / AI Analysis layers → Execution, with the closed-loop quant workflow (Idea → Indicator → Strategy → Backtest → Optimize → Execute → Monitor)" width="960">
   <p><em>AI research -> Strategy code -> Backtest -> Paper/Live execution -> Monitoring</em></p>
 </div>
 
 ## Technical highlights
 
-| | What makes QuantDinger different |
+| | What makes 深度方略-Pro different |
 |---|----------------------------------|
 | **Full-stack quant OS** | Charting, indicator IDE, AI research, backtests, live bots, quick trade, and broker account management — one product, one Postgres state store. |
 | **Agent-native** | First-class **Agent Gateway** (`/api/agent/v1`) + **[`quantdinger-mcp`](https://pypi.org/project/quantdinger-mcp/)** on PyPI — Cursor, Claude Code, and Codex can read markets, run backtests, and trade (paper by default) with full audit logs. |
@@ -185,8 +186,8 @@ QuantDinger is a **self-hosted, local-first** quantitative infrastructure layer 
 **Lightest — two files only (no `git clone`):**
 
 ```bash
-curl -O https://raw.githubusercontent.com/brokermr810/QuantDinger/main/docker-compose.ghcr.yml
-curl -o backend.env https://raw.githubusercontent.com/brokermr810/QuantDinger/main/backend_api_python/env.example
+curl -O https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/docker-compose.ghcr.yml
+curl -o backend.env https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/backend_api_python/env.example
 # Edit backend.env before first start:
 #   ADMIN_USER=your_admin_user
 #   ADMIN_PASSWORD=your_secure_password
@@ -204,15 +205,15 @@ This repo ships the **backend**, **Docker Compose** stack, and **documentation**
 
 | Repository | What it is |
 |------------|------------|
-| **[QuantDinger](https://github.com/brokermr810/QuantDinger)** (this repo) | Backend (Flask/Python), Compose stack, docs |
-| **[QuantDinger-Vue](https://github.com/brokermr810/QuantDinger-Vue)** | **Web frontend source** (Vue) — tagging `v*` publishes `ghcr.io/brokermr810/quantdinger-frontend` automatically |
-| **[QuantDinger-Mobile](https://github.com/brokermr810/QuantDinger-Mobile)** | **Open-source mobile client** — pairs with your self-hosted or SaaS backend |
+| **[深度方略-Pro](https://github.com/503496348-ops/quantdinger-pro)** (this repo) | Backend (Flask/Python), Compose stack, docs |
+| **[深度方略-Pro-Vue](https://github.com/503496348-ops/quantdinger-pro-Vue)** | **Web frontend source** (Vue) — tagging `v*` publishes `ghcr.io/503496348-ops/quantdinger-frontend` automatically |
+| **[深度方略-Pro-Mobile](https://github.com/503496348-ops/quantdinger-pro-Mobile)** | **Open-source mobile client** — pairs with your self-hosted or SaaS backend |
 
-**Note:** Node.js is only required if you build the web UI from **QuantDinger-Vue**; the default Docker quick start pulls the published image and does not need it.
+**Note:** Node.js is only required if you build the web UI from **深度方略-Pro-Vue**; the default Docker quick start pulls the published image and does not need it.
 
 ## Use it from an AI agent (Cursor / Claude Code / Codex / MCP)
 
-QuantDinger ships an **Agent Gateway** at `/api/agent/v1` plus a small **MCP server** ([`quantdinger-mcp`](https://pypi.org/project/quantdinger-mcp/) on PyPI) that wraps it as Model Context Protocol tools. Issue a token once and your AI client can read markets, manage strategies, run backtests, and (paper-only by default) place trades — without ever seeing your exchange keys or your admin JWT.
+深度方略-Pro ships an **Agent Gateway** at `/api/agent/v1` plus a small **MCP server** ([`quantdinger-mcp`](https://pypi.org/project/quantdinger-mcp/) on PyPI) that wraps it as Model Context Protocol tools. Issue a token once and your AI client can read markets, manage strategies, run backtests, and (paper-only by default) place trades — without ever seeing your exchange keys or your admin JWT.
 
 > Every agent call is **audit-logged**, and trading-class tokens are **paper-only by default**. Live execution requires both `paper_only=false` on the token AND `AGENT_LIVE_TRADING_ENABLED=true` on the server.
 
@@ -279,7 +280,7 @@ Deeper references: [AI Integration design](docs/agent/AI_INTEGRATION_DESIGN.md) 
 
 **Design principle:** separate **market data ingestion**, **strategy/backtest compute**, and **order execution** so research never shares a code path with live capital unless you explicitly promote a strategy.
 
-**Stack:** Nginx serves the prebuilt Vue SPA (`ghcr.io/brokermr810/quantdinger-frontend`); **Flask + Gunicorn** API hosts strategy, AI, billing, and agent services; **PostgreSQL 16** is the system of record; **Redis 7** backs cache and worker coordination. Exchanges, brokers, LLMs, and payment rails plug in through env-driven adapters — swap providers without forking core code.
+**Stack:** Nginx serves the prebuilt Vue SPA (`ghcr.io/503496348-ops/quantdinger-frontend`); **Flask + Gunicorn** API hosts strategy, AI, billing, and agent services; **PostgreSQL 16** is the system of record; **Redis 7** backs cache and worker coordination. Exchanges, brokers, LLMs, and payment rails plug in through env-driven adapters — swap providers without forking core code.
 
 **Runtime flow:** market feeds → indicator/signal layer → strategy engine → backtest or live runtime → venue-specific execution adapters; pending orders dispatched by background workers with health checks and retry semantics.
 
@@ -345,7 +346,7 @@ flowchart LR
 
 > **Already ran [Try in 2 minutes](#try-in-2-minutes)?** Skip this section — it's the same outcome, just expanded into a step-by-step checklist for first-time deployers and operations folks who want to understand every knob.
 
-This section mirrors a typical “local deploy” path: **prepare the host → obtain the code → configure secrets → start the stack → verify → harden → optionally wire AI**. Node.js is **not** required: the `frontend` service pulls `ghcr.io/brokermr810/quantdinger-frontend` directly, so Nginx serves the SPA without any local build step.
+This section mirrors a typical “local deploy” path: **prepare the host → obtain the code → configure secrets → start the stack → verify → harden → optionally wire AI**. Node.js is **not** required: the `frontend` service pulls `ghcr.io/503496348-ops/quantdinger-frontend` directly, so Nginx serves the SPA without any local build step.
 
 ### Prerequisites
 
@@ -359,8 +360,8 @@ This section mirrors a typical “local deploy” path: **prepare the host → o
 ### 1) Clone the repository
 
 ```bash
-git clone https://github.com/brokermr810/QuantDinger.git
-cd QuantDinger
+git clone https://github.com/503496348-ops/quantdinger-pro.git
+cd 深度方略-Pro
 ```
 
 ### 2) Create backend configuration (mandatory)
@@ -402,9 +403,9 @@ docker compose pull
 docker compose up -d
 ```
 
-- **`frontend`** — pulls `ghcr.io/brokermr810/quantdinger-frontend:latest` (no local Vue tree required).
+- **`frontend`** — pulls `ghcr.io/503496348-ops/quantdinger-frontend:latest` (no local Vue tree required).
 - **`backend`** — built from `./backend_api_python` on first start if no local image exists yet.
-- For UI development from Vue source, clone **QuantDinger-Vue** into `./QuantDinger-Vue/` and add `-f docker-compose.build.yml` to the command (see *Build the frontend from Vue source* below).
+- For UI development from Vue source, clone **深度方略-Pro-Vue** into `./深度方略-Pro-Vue/` and add `-f docker-compose.build.yml` to the command (see *Build the frontend from Vue source* below).
 
 Services: **`postgres`**, **`redis`**, **`backend`**, **`frontend`** (see `docker-compose.yml`).
 
@@ -413,8 +414,8 @@ Services: **`postgres`**, **`redis`**, **`backend`**, **`frontend`** (see `docke
 Prebuilt multi-arch (amd64/arm64) images for **both** backend and frontend — no `git clone`:
 
 ```bash
-curl -O https://raw.githubusercontent.com/brokermr810/QuantDinger/main/docker-compose.ghcr.yml
-curl -o backend.env https://raw.githubusercontent.com/brokermr810/QuantDinger/main/backend_api_python/env.example
+curl -O https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/docker-compose.ghcr.yml
+curl -o backend.env https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/backend_api_python/env.example
 docker compose -f docker-compose.ghcr.yml pull
 docker compose -f docker-compose.ghcr.yml up -d
 ```
@@ -434,7 +435,7 @@ IMAGE_TAG=3.0.22
 # FRONTEND_IMAGE=ghcr.io/<your-fork>/quantdinger-frontend
 ```
 
-Tag resolution: `BACKEND_TAG` / `FRONTEND_TAG` → `IMAGE_TAG` → compose default (`latest`). Without a root `.env`, both compose files pull `ghcr.io/brokermr810/quantdinger-{backend,frontend}:latest`. Pin a specific release by setting `IMAGE_TAG` (lockstep) or `BACKEND_TAG` / `FRONTEND_TAG` (per-side) — see [GitHub Releases](https://github.com/brokermr810/QuantDinger/releases) for available tags.
+Tag resolution: `BACKEND_TAG` / `FRONTEND_TAG` → `IMAGE_TAG` → compose default (`latest`). Without a root `.env`, both compose files pull `ghcr.io/503496348-ops/quantdinger-{backend,frontend}:latest`. Pin a specific release by setting `IMAGE_TAG` (lockstep) or `BACKEND_TAG` / `FRONTEND_TAG` (per-side) — see [GitHub Releases](https://github.com/503496348-ops/quantdinger-pro/releases) for available tags.
 
 #### Version stamping
 
@@ -446,14 +447,14 @@ APP_VERSION=$(git describe --tags --abbrev=0 | sed 's/^v//') docker compose up -
 
 #### Alternative: build the frontend from Vue source
 
-If you have access to the **QuantDinger-Vue** repo and want to iterate on UI source (theme tweaks, forks, debugging) instead of pulling the published image, clone it into the `./QuantDinger-Vue/` slot at the repo root (gitignored) and let Compose build from there:
+If you have access to the **深度方略-Pro-Vue** repo and want to iterate on UI source (theme tweaks, forks, debugging) instead of pulling the published image, clone it into the `./深度方略-Pro-Vue/` slot at the repo root (gitignored) and let Compose build from there:
 
 ```bash
-git clone https://github.com/brokermr810/QuantDinger-Vue.git QuantDinger-Vue
+git clone https://github.com/503496348-ops/quantdinger-pro-Vue.git 深度方略-Pro-Vue
 docker compose -f docker-compose.yml -f docker-compose.build.yml up -d --build
 ```
 
-The main `docker-compose.yml` only pulls the GHCR image; the override file `docker-compose.build.yml` adds the local `build:` block. Without the override, `./QuantDinger-Vue/` does not need to exist. Point `FRONTEND_SRC_PATH=/abs/path/to/QuantDinger-Vue` if you'd rather keep the source somewhere else, or set `COMPOSE_FILE=docker-compose.yml:docker-compose.build.yml` in a root `.env` to skip the long `-f -f` invocation. The locally built image is tagged the same way as the published one (`FRONTEND_TAG` / `IMAGE_TAG` rules apply), so it slots into the rest of the stack with no further changes.
+The main `docker-compose.yml` only pulls the GHCR image; the override file `docker-compose.build.yml` adds the local `build:` block. Without the override, `./深度方略-Pro-Vue/` does not need to exist. Point `FRONTEND_SRC_PATH=/abs/path/to/深度方略-Pro-Vue` if you'd rather keep the source somewhere else, or set `COMPOSE_FILE=docker-compose.yml:docker-compose.build.yml` in a root `.env` to skip the long `-f -f` invocation. The locally built image is tagged the same way as the published one (`FRONTEND_TAG` / `IMAGE_TAG` rules apply), so it slots into the rest of the stack with no further changes.
 
 ### 5) Verify and sign in
 
@@ -494,8 +495,8 @@ ATLASCLOUD_BASE_URL=https://api.atlascloud.ai/v1
 Use **Docker Desktop** (WSL2 backend recommended). From PowerShell in the repo root:
 
 ```powershell
-git clone https://github.com/brokermr810/QuantDinger.git
-Set-Location QuantDinger
+git clone https://github.com/503496348-ops/quantdinger-pro.git
+Set-Location 深度方略-Pro
 Copy-Item backend_api_python\env.example -Destination backend_api_python\.env
 $key = py -c "import secrets; print(secrets.token_hex(32))"
 (Get-Content backend_api_python\.env) -replace '^SECRET_KEY=.*$', "SECRET_KEY=$key" | Set-Content backend_api_python\.env -Encoding UTF8
@@ -512,7 +513,7 @@ If `py` is not on PATH, use `python` or `python3` in the one-liner that generate
 
 | Symptom | What to check |
 |---------|----------------|
-| `QuantDinger-Vue` not found | You added `-f docker-compose.build.yml` without cloning Vue source. Drop the override (plain `docker compose up -d`) or clone into `./QuantDinger-Vue/` first. |
+| `深度方略-Pro-Vue` not found | You added `-f docker-compose.build.yml` without cloning Vue source. Drop the override (plain `docker compose up -d`) or clone into `./深度方略-Pro-Vue/` first. |
 | `redis` / `python` / `node` pull fails, `content size of zero` | Docker Hub unreachable from Docker Desktop. Set root `.env` `IMAGE_PREFIX=docker.m.daocloud.io/library/` and/or configure **Docker Desktop → Proxies** (system VPN alone is often not enough). |
 | Backend exits immediately | `SECRET_KEY` still default, or invalid `.env` syntax. Read `docker compose logs backend`. |
 | Blank page or API errors from browser | `FRONTEND_URL` / origins mismatch; API not reachable from the host you opened. |
@@ -549,7 +550,7 @@ After the stack is healthy: (1) run an **AI asset / market analysis** so LLM and
 
 ## Minimal Example: Python Indicator Strategy
 
-This is the kind of Python-native strategy logic QuantDinger is designed for:
+This is the kind of Python-native strategy logic 深度方略-Pro is designed for:
 
 ```python
 # @param sma_short int 14 Short moving average
@@ -621,7 +622,7 @@ See full examples:
 
 ## Strategy Development Modes
 
-QuantDinger supports two main strategy authoring models:
+深度方略-Pro supports two main strategy authoring models:
 
 ### IndicatorStrategy
 
@@ -647,7 +648,7 @@ The example scripts live in `docs/examples/` and are kept aligned with the curre
 ## Repository Layout
 
 ```text
-QuantDinger/
+深度方略-Pro/
 ├── backend_api_python/      # Open backend source code
 │   ├── app/routes/          # REST endpoints
 │   ├── app/services/        # AI, trading, billing, backtest, integrations
@@ -656,7 +657,7 @@ QuantDinger/
 │   └── Dockerfile
 ├── docs/                    # Product, strategy, and deployment documentation
 ├── install.sh               # One-line GHCR install (curl | bash)
-├── docker-compose.yml       # Web UI via GHCR; optional ./QuantDinger-Vue/ for local UI builds
+├── docker-compose.yml       # Web UI via GHCR; optional ./深度方略-Pro-Vue/ for local UI builds
 ├── docker-compose.ghcr.yml  # Zero-repo deploy — both images from GHCR
 ├── LICENSE
 └── TRADEMARKS.md
@@ -681,7 +682,7 @@ Use `backend_api_python/env.example` as the primary template. Key areas include:
 | Workers | `ENABLE_PENDING_ORDER_WORKER`, `ENABLE_PORTFOLIO_MONITOR`, `ENABLE_REFLECTION_WORKER` |
 | AI tuning | `ENABLE_AI_ENSEMBLE`, `ENABLE_CONFIDENCE_CALIBRATION`, `AI_ENSEMBLE_MODELS` |
 
-Economic calendar data is free-first: QuantDinger uses the no-key AkShare/WallstreetCN calendar fallback by default, can use Trading Economics when credentials are configured, and keeps Finnhub paid-only calendar/social sentiment endpoints disabled unless `FINNHUB_FREE_ONLY=false`.
+Economic calendar data is free-first: 深度方略-Pro uses the no-key AkShare/WallstreetCN calendar fallback by default, can use Trading Economics when credentials are configured, and keeps Finnhub paid-only calendar/social sentiment endpoints disabled unless `FINNHUB_FREE_ONLY=false`.
 
 ## Documentation
 
@@ -701,29 +702,29 @@ Economic calendar data is free-first: QuantDinger uses the no-key AkShare/Wallst
 
 ## FAQ
 
-### Is QuantDinger really self-hosted?
+### Is 深度方略-Pro really self-hosted?
 
 Yes. The default deployment model is your own Docker Compose stack with your own database, Redis instance, credentials, and environment configuration.
 
-### Is QuantDinger only for crypto trading?
+### Is 深度方略-Pro only for crypto trading?
 
 No. Crypto is a major focus, but the platform also includes IBKR and Alpaca workflows for US stocks / ETFs (Alpaca additionally covers crypto) and MT5 workflows for forex.
 
 ### Can I write strategies directly in Python?
 
-Yes. QuantDinger supports both dataframe-style `IndicatorStrategy` development and event-driven `ScriptStrategy` development. You can also use AI to generate a starting point and then edit it yourself.
+Yes. 深度方略-Pro supports both dataframe-style `IndicatorStrategy` development and event-driven `ScriptStrategy` development. You can also use AI to generate a starting point and then edit it yourself.
 
 ### Is this a research tool or a live trading platform?
 
-It is both. QuantDinger is built to connect AI research, charting, strategy development, backtesting, quick trade flows, and live execution operations in one system.
+It is both. 深度方略-Pro is built to connect AI research, charting, strategy development, backtesting, quick trade flows, and live execution operations in one system.
 
-### Can I use QuantDinger commercially?
+### Can I use 深度方略-Pro commercially?
 
-The backend is licensed under Apache 2.0. The **web** frontend source ([QuantDinger-Vue](https://github.com/brokermr810/QuantDinger-Vue)) uses a separate source-available license — review both and contact the project for commercial frontend authorization if needed. The **[mobile app repo](https://github.com/brokermr810/QuantDinger-Mobile)** is open source under its own license (see that repository).
+The backend is licensed under Apache 2.0. The **web** frontend source ([深度方略-Pro-Vue](https://github.com/503496348-ops/quantdinger-pro-Vue)) uses a separate source-available license — review both and contact the project for commercial frontend authorization if needed. The **[mobile app repo](https://github.com/503496348-ops/quantdinger-pro-Mobile)** is open source under its own license (see that repository).
 
 ### Is there a mobile app?
 
-Yes — see **[QuantDinger-Mobile](https://github.com/brokermr810/QuantDinger-Mobile)** (open source). It connects to the same backend you self-host or to SaaS.
+Yes — see **[深度方略-Pro-Mobile](https://github.com/503496348-ops/quantdinger-pro-Mobile)** (open source). It connects to the same backend you self-host or to SaaS.
 
 ## Exchange Partner Links
 
@@ -752,7 +753,7 @@ After opening a TMGM account, install MetaTrader 5 and bind your server/login un
 
 - Backend source code is licensed under **Apache License 2.0**. See `LICENSE`.
 - This repository distributes the frontend UI here as **prebuilt files** for integrated deployment.
-- The frontend source code is available separately at [QuantDinger Frontend](https://github.com/brokermr810/QuantDinger-Vue) under the **QuantDinger Frontend Source-Available License v1.0**.
+- The frontend source code is available separately at [深度方略-Pro Frontend](https://github.com/503496348-ops/quantdinger-pro-Vue) under the **深度方略-Pro Frontend Source-Available License v1.0**.
 - Under that frontend license, non-commercial use and eligible qualified non-profit use are permitted free of charge, while commercial use requires a separate commercial license from the copyright holder.
 - Trademark, branding, attribution, and watermark usage are governed separately and may not be removed or altered without permission. See `TRADEMARKS.md`.
 
@@ -764,7 +765,7 @@ For commercial licensing, frontend source access, branding authorization, or dep
 
 ## Legal Notice and Compliance
 
-QuantDinger is intended for **lawful** research, education, and compliant trading only — not for fraud, market manipulation, sanctions evasion, money laundering, or other illegal activity. Operators must follow applicable laws, licensing, and exchange rules in every jurisdiction where they deploy. **This project does not provide legal, tax, investment, or regulatory advice.** You use the software at your own risk; to the extent permitted by law, contributors disclaim liability for trading losses, service interruption, or regulatory enforcement arising from use or misuse.
+深度方略-Pro is intended for **lawful** research, education, and compliant trading only — not for fraud, market manipulation, sanctions evasion, money laundering, or other illegal activity. Operators must follow applicable laws, licensing, and exchange rules in every jurisdiction where they deploy. **This project does not provide legal, tax, investment, or regulatory advice.** You use the software at your own risk; to the extent permitted by law, contributors disclaim liability for trading losses, service interruption, or regulatory enforcement arising from use or misuse.
 
 ## Community and Support
 
@@ -776,7 +777,7 @@ QuantDinger is intended for **lawful** research, education, and compliant tradin
 
 - [Contributing Guide](CONTRIBUTING.md)
 - [Contributors](CONTRIBUTORS.md)
-- [Report Bugs / Request Features](https://github.com/brokermr810/QuantDinger/issues)
+- [Report Bugs / Request Features](https://github.com/503496348-ops/quantdinger-pro/issues)
 - Email: [support@quantdinger.com](mailto:support@quantdinger.com)
 
 ## Support the Project
@@ -789,11 +790,11 @@ Crypto donations:
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=brokermr810/QuantDinger&type=Date)](https://star-history.com/#brokermr810/QuantDinger&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=503496348-ops/quantdinger-pro&type=Date)](https://star-history.com/#503496348-ops/quantdinger-pro&Date)
 
 ## Acknowledgements
 
-QuantDinger stands on top of a strong open-source ecosystem. Special thanks to projects such as:
+深度方略-Pro stands on top of a strong open-source ecosystem. Special thanks to projects such as:
 
 - [Flask](https://flask.palletsprojects.com/)
 - [Pandas](https://pandas.pydata.org/)
@@ -808,6 +809,6 @@ QuantDinger stands on top of a strong open-source ecosystem. Special thanks to p
 
 ## P.S. — A Note on the Name
 
-**QuantDinger** is a small tribute to **[Erwin Schrödinger](https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger)** — the "-dinger" in our name is the tail of "Schrödinger". The cat in the box was a thought experiment; every un-fired strategy is its own little version of it — simultaneously winning and losing until the order actually fills. Backtests open the box. Live trading collapses the wavefunction. Trade carefully.
+**深度方略-Pro** is a small tribute to **[Erwin Schrödinger](https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger)** — the "-dinger" in our name is the tail of "Schrödinger". The cat in the box was a thought experiment; every un-fired strategy is its own little version of it — simultaneously winning and losing until the order actually fills. Backtests open the box. Live trading collapses the wavefunction. Trade carefully.
 
-<p align="center"><sub>If QuantDinger is useful to you, a GitHub star helps the project a lot.</sub></p>
+<p align="center"><sub>If 深度方略-Pro is useful to you, a GitHub star helps the project a lot.</sub></p>

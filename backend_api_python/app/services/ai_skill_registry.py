@@ -1,4 +1,4 @@
-"""Central registry for QuantDinger Copilot skills.
+"""Central registry for 深度方略-Pro Copilot skills.
 
 The registry is intentionally metadata-first. It gives the UI, prompts, and
 future tool-calling layer one shared source of truth for what the assistant can
@@ -90,7 +90,7 @@ _SKILLS: tuple[SkillDefinition, ...] = (
             "请基于 {symbol_label} 做一份专业投研诊断：先给当前结论，再分析趋势、量能、关键支撑阻力、资金面、交易计划和风险。数据不足时请说明缺口并给出条件化判断。",
             "Analyze {symbol_label} professionally. Start with the current read, then cover trend, volume, key support/resistance, capital flow, trading plan, and risks. If data is missing, state the gap and give conditional conclusions.",
         ),
-        system_instruction="Use QuantDinger market snapshots first; do not invent live data; include triggers, invalidation, and risk controls.",
+        system_instruction="Use 深度方略-Pro market snapshots first; do not invent live data; include triggers, invalidation, and risk controls.",
         keywords=("走势", "趋势", "行情", "支撑", "阻力", "trend", "support", "resistance", "market"),
         requires=("market_data",),
         produces=("market_report", "risk_plan"),
@@ -121,10 +121,10 @@ _SKILLS: tuple[SkillDefinition, ...] = (
         label=_s("策略研发", "Strategy Lab"),
         description=_s("从标的上下文出发，生成可落地到策略 IDE 的研究、代码和回测方案", "Develop a strategy workflow from the selected market context, including research, code draft, and backtest plan"),
         prompt_template=_s(
-            "请基于 {symbol_label} 做一次策略研发。我的想法/偏好：\n交易周期：\n风险偏好：\n希望利用的信号或逻辑：\n不希望出现的行为：\n请先理解需求并补充关键问题；如信息足够，再生成适合 QuantDinger 策略 IDE 的草稿和回测验证步骤。",
-            "Run strategy research for {symbol_label}. My preferences:\nTimeframe:\nRisk profile:\nSignals or logic I want:\nBehaviors to avoid:\nFirst understand the requirement and ask key questions; if enough information is available, generate a QuantDinger Strategy IDE draft and backtest validation steps.",
+            "请基于 {symbol_label} 做一次策略研发。我的想法/偏好：\n交易周期：\n风险偏好：\n希望利用的信号或逻辑：\n不希望出现的行为：\n请先理解需求并补充关键问题；如信息足够，再生成适合 深度方略-Pro 策略 IDE 的草稿和回测验证步骤。",
+            "Run strategy research for {symbol_label}. My preferences:\nTimeframe:\nRisk profile:\nSignals or logic I want:\nBehaviors to avoid:\nFirst understand the requirement and ask key questions; if enough information is available, generate a 深度方略-Pro Strategy IDE draft and backtest validation steps.",
         ),
-        system_instruction="Use the QuantDinger Strategy IDE workflow. Prefer IndicatorStrategy code for signal-based strategies; never output Pine Script unless explicitly requested.",
+        system_instruction="Use the 深度方略-Pro Strategy IDE workflow. Prefer IndicatorStrategy code for signal-based strategies; never output Pine Script unless explicitly requested.",
         keywords=("指标", "indicator", "ide", "图表策略"),
         requires=("market_data", "strategy_requirements"),
         produces=("indicator_code", "backtest_plan"),
@@ -142,10 +142,10 @@ _SKILLS: tuple[SkillDefinition, ...] = (
         label=_s("脚本策略", "Script strategy"),
         description=_s("生成 Python ScriptStrategy，适合复杂逻辑和自动执行", "Generate Python ScriptStrategy for complex automated logic"),
         prompt_template=_s(
-            "请为 {symbol_label} 设计一个脚本策略。我的想法/偏好：\n交易周期：\n风险偏好：\n信号逻辑：\n仓位/止损/止盈规则：\n请先和我确认需求，再生成 QuantDinger Python ScriptStrategy。",
-            "Design a Python ScriptStrategy for {symbol_label}. Preferences:\nTimeframe:\nRisk profile:\nSignal logic:\nSizing/stop/take-profit rules:\nConfirm requirements with me before generating QuantDinger Python ScriptStrategy code.",
+            "请为 {symbol_label} 设计一个脚本策略。我的想法/偏好：\n交易周期：\n风险偏好：\n信号逻辑：\n仓位/止损/止盈规则：\n请先和我确认需求，再生成 深度方略-Pro Python ScriptStrategy。",
+            "Design a Python ScriptStrategy for {symbol_label}. Preferences:\nTimeframe:\nRisk profile:\nSignal logic:\nSizing/stop/take-profit rules:\nConfirm requirements with me before generating 深度方略-Pro Python ScriptStrategy code.",
         ),
-        system_instruction="Use QuantDinger ScriptStrategy contracts and include parameter, risk, and test notes.",
+        system_instruction="Use 深度方略-Pro ScriptStrategy contracts and include parameter, risk, and test notes.",
         keywords=("脚本策略", "python", "scriptstrategy", "自动策略"),
         requires=("market_data", "strategy_requirements"),
         produces=("script_strategy_code", "backtest_plan"),
@@ -241,8 +241,8 @@ _SKILLS: tuple[SkillDefinition, ...] = (
         label=_s("配置检查", "Setup check"),
         description=_s("检查 LLM、数据源、券商、积分和通知配置", "Check LLM, data source, broker, credits, and notifications"),
         prompt_template=_s(
-            "请帮我检查 QuantDinger 当前部署是否完整：LLM/API Key、数据源、券商账户、积分余额、网络代理、通知配置。请按问题现象、可能原因、配置入口、验证方式输出。",
-            "Check whether my QuantDinger deployment is complete: LLM/API key, data source, broker account, credits, proxy, and notifications. Output symptoms, causes, where to configure, and how to verify.",
+            "请帮我检查 深度方略-Pro 当前部署是否完整：LLM/API Key、数据源、券商账户、积分余额、网络代理、通知配置。请按问题现象、可能原因、配置入口、验证方式输出。",
+            "Check whether my 深度方略-Pro deployment is complete: LLM/API key, data source, broker account, credits, proxy, and notifications. Output symptoms, causes, where to configure, and how to verify.",
         ),
         system_instruction="Use preflight status when present. Give direct navigation actions for missing setup.",
         keywords=("配置", "部署", "key", "api", "数据源", "券商", "setup", "preflight"),
@@ -313,8 +313,8 @@ _EXTRA_SKILLS: tuple[SkillDefinition, ...] = (
         label=_s("数据源诊断", "Data source doctor"),
         description=_s("检查行情、K线、成交量、财务和新闻数据源可用性", "Check price, kline, volume, financial, and news feed readiness"),
         prompt_template=_s(
-            "请检查 QuantDinger 当前数据源配置是否足够支撑我的任务。请按行情、K线、成交量、财务、新闻、衍生品数据分别说明可用性、缺口、配置入口和验证方式。",
-            "Check whether current QuantDinger data sources can support my task. Cover price, klines, volume, fundamentals, news, and derivatives data with gaps, config entry, and verification.",
+            "请检查 深度方略-Pro 当前数据源配置是否足够支撑我的任务。请按行情、K线、成交量、财务、新闻、衍生品数据分别说明可用性、缺口、配置入口和验证方式。",
+            "Check whether current 深度方略-Pro data sources can support my task. Cover price, klines, volume, fundamentals, news, and derivatives data with gaps, config entry, and verification.",
         ),
         system_instruction="Use preflight and data warnings when present. Do not mask missing feeds.",
         keywords=("数据源", "行情源", "K线", "成交量", "data source", "feed"),
@@ -330,8 +330,8 @@ _EXTRA_SKILLS: tuple[SkillDefinition, ...] = (
         label=_s("行情数据查询", "Market data lookup"),
         description=_s("查询价格、K线、成交量和周期快照，作为分析、回测和策略设计的输入", "Query price, klines, volume, and timeframe snapshots for analysis, backtesting, and strategy design"),
         prompt_template=_s(
-            "请使用 QuantDinger 系统数据源查询 {symbol_label} 的行情上下文。优先读取最新价格、1H/4H/1D K线、成交量、关键高低点和数据缺口；如果标的不明确，请先识别候选标的，不要直接套用下拉框。",
-            "Use QuantDinger data sources to retrieve market context for {symbol_label}. Prefer latest price, 1H/4H/1D klines, volume, key highs/lows, and data gaps. If the symbol is ambiguous, resolve candidates first instead of forcing the dropdown symbol.",
+            "请使用 深度方略-Pro 系统数据源查询 {symbol_label} 的行情上下文。优先读取最新价格、1H/4H/1D K线、成交量、关键高低点和数据缺口；如果标的不明确，请先识别候选标的，不要直接套用下拉框。",
+            "Use 深度方略-Pro data sources to retrieve market context for {symbol_label}. Prefer latest price, 1H/4H/1D klines, volume, key highs/lows, and data gaps. If the symbol is ambiguous, resolve candidates first instead of forcing the dropdown symbol.",
         ),
         system_instruction="Use system market data before answering price, kline, or trend questions. If data is unavailable, explain the missing source and guide setup.",
         keywords=("行情", "价格", "实时价格", "K线", "k线", "K线数据", "成交量", "ohlcv", "kline", "klines", "price", "market data", "quote"),
@@ -403,8 +403,8 @@ _EXTRA_SKILLS: tuple[SkillDefinition, ...] = (
         label=_s("指标开发契约", "Indicator authoring"),
         description=_s("读取指标 IDE 输入输出契约，生成符合平台规范的指标", "Use the Indicator IDE contract to author compliant indicators"),
         prompt_template=_s(
-            "请先读取 QuantDinger 指标开发契约，再帮我设计指标。必须说明输入、输出、参数、绘图元素、信号标记和验证步骤。",
-            "Read the QuantDinger indicator authoring contract first, then design the indicator. Cover inputs, outputs, parameters, drawings, signals, and validation steps.",
+            "请先读取 深度方略-Pro 指标开发契约，再帮我设计指标。必须说明输入、输出、参数、绘图元素、信号标记和验证步骤。",
+            "Read the 深度方略-Pro indicator authoring contract first, then design the indicator. Cover inputs, outputs, parameters, drawings, signals, and validation steps.",
         ),
         system_instruction="Follow the platform authoring contract before generating code.",
         keywords=("指标开发", "authoring", "contract", "绘图", "信号标记"),
@@ -423,8 +423,8 @@ _EXTRA_SKILLS: tuple[SkillDefinition, ...] = (
         label=_s("指标代码验证", "Indicator validation"),
         description=_s("保存前验证指标代码大小、语法、输出契约和安全边界", "Validate indicator code size, syntax, output contract, and safety boundaries before saving"),
         prompt_template=_s(
-            "请帮我验证这段指标代码是否符合 QuantDinger 指标 IDE 规范。请指出语法问题、契约问题、运行风险和修改建议。",
-            "Validate this indicator code against QuantDinger Indicator IDE rules. Report syntax issues, contract mismatches, runtime risks, and fixes.",
+            "请帮我验证这段指标代码是否符合 深度方略-Pro 指标 IDE 规范。请指出语法问题、契约问题、运行风险和修改建议。",
+            "Validate this indicator code against 深度方略-Pro Indicator IDE rules. Report syntax issues, contract mismatches, runtime risks, and fixes.",
         ),
         system_instruction="Use validation before suggesting save or backtest.",
         keywords=("验证", "检查代码", "validate", "lint", "代码质量"),
@@ -579,10 +579,10 @@ _EXTRA_SKILLS: tuple[SkillDefinition, ...] = (
         category="integration",
         icon="deployment-unit",
         label=_s("MCP 集成", "MCP integration"),
-        description=_s("配置 QuantDinger MCP Server、连接外部 AI 客户端并验证工具", "Configure QuantDinger MCP Server, connect external AI clients, and verify tools"),
+        description=_s("配置 深度方略-Pro MCP Server、连接外部 AI 客户端并验证工具", "Configure 深度方略-Pro MCP Server, connect external AI clients, and verify tools"),
         prompt_template=_s(
-            "请帮我配置 QuantDinger MCP Server。请根据我的客户端说明环境变量、Agent Token 权限、连接方式、可用工具、验证步骤和常见故障。",
-            "Help configure QuantDinger MCP Server. Based on my client, explain env vars, Agent Token scopes, transport, available tools, verification, and troubleshooting.",
+            "请帮我配置 深度方略-Pro MCP Server。请根据我的客户端说明环境变量、Agent Token 权限、连接方式、可用工具、验证步骤和常见故障。",
+            "Help configure 深度方略-Pro MCP Server. Based on my client, explain env vars, Agent Token scopes, transport, available tools, verification, and troubleshooting.",
         ),
         system_instruction="Keep MCP live trading disabled; explain REST-only live boundary when needed.",
         keywords=("mcp", "server", "外部AI", "Claude", "Cursor"),
@@ -667,8 +667,8 @@ _EXTRA_SKILLS: tuple[SkillDefinition, ...] = (
         label=_s("发布体检", "Release doctor"),
         description=_s("检查前端、后端、Docker、数据库迁移和关键工作流是否正常", "Check frontend, backend, Docker, migrations, and critical workflows"),
         prompt_template=_s(
-            "请帮我做一次 QuantDinger 发布体检。请检查前端、后端、Docker、数据库迁移、LLM、数据源、MCP、回测和实盘安全边界。",
-            "Run a QuantDinger release health check. Cover frontend, backend, Docker, migrations, LLM, data sources, MCP, backtesting, and live safety boundaries.",
+            "请帮我做一次 深度方略-Pro 发布体检。请检查前端、后端、Docker、数据库迁移、LLM、数据源、MCP、回测和实盘安全边界。",
+            "Run a 深度方略-Pro release health check. Cover frontend, backend, Docker, migrations, LLM, data sources, MCP, backtesting, and live safety boundaries.",
         ),
         system_instruction="Produce a practical checklist with verification commands and rollback notes.",
         keywords=("发布", "体检", "docker", "部署", "release", "health"),
@@ -929,7 +929,7 @@ def build_skill_prompt(language: str, message: str = "", intent: str = "") -> st
     if not matched:
         matched = [skill for skill, _ in sorted(_all_skill_entries(False), key=lambda item: (-item[0].priority, item[0].id))[:6]]
     lines = [
-        "[QuantDinger skill registry]",
+        "[深度方略-Pro skill registry]",
         "Use these registered skills as the allowed workflow map. Skills describe capabilities, requirements, outputs, and safety level.",
         "When a task matches a skill, follow that skill's instruction and ask for missing requirements instead of inventing them.",
     ]

@@ -1,5 +1,5 @@
 """
-OpenAPI / flask-smorest integration for the QuantDinger human web API.
+OpenAPI / flask-smorest integration for the 深度方略-Pro human web API.
 
 Documented routes live here and are merged into ``docs/api/openapi.yaml`` by
 ``scripts/export_openapi.py``. Legacy Blueprint routes remain in ``app/routes/``
@@ -28,13 +28,13 @@ def _openapi_enabled() -> bool:
 
 def init_openapi(app: Flask) -> Api:
     """Register flask-smorest, shared components, and documented blueprints."""
-    app.config.setdefault("API_TITLE", "QuantDinger Web API")
+    app.config.setdefault("API_TITLE", "深度方略-Pro Web API")
     app.config.setdefault("API_VERSION", "1.0.0")
     app.config.setdefault("OPENAPI_VERSION", "3.0.3")
     app.config.setdefault(
         "OPENAPI_DESCRIPTION",
         (
-            "Human-facing REST API for QuantDinger. "
+            "Human-facing REST API for 深度方略-Pro. "
             "Agent integrations use `/api/agent/v1` — see "
             "`docs/agent/agent-openapi.json`. "
             "Conventions: `docs/API_CONVENTIONS.md`."
@@ -47,8 +47,8 @@ def init_openapi(app: Flask) -> Api:
             "info": {
                 "description": app.config.get("OPENAPI_DESCRIPTION", ""),
                 "contact": {
-                    "name": "QuantDinger",
-                    "url": "https://github.com/brokermr810/quantdinger",
+                    "name": "深度方略-Pro",
+                    "url": "https://github.com/503496348-ops/quantdinger",
                 },
                 "license": {
                     "name": "See repository LICENSE",

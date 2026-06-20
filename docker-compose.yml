@@ -1,4 +1,4 @@
-# QuantDinger Docker Compose - One-Click Deployment
+# 深度方略-Pro Docker Compose - One-Click Deployment
 # Usage:
 #   1. Copy env.example to .env and edit your settings
 #      cp backend_api_python/env.example backend_api_python/.env
@@ -9,7 +9,7 @@
 #   4. Open http://localhost:8888
 #
 # Backend is built from local source. Frontend is pulled from GHCR — its source
-# lives in the private QuantDinger-Vue repo, which publishes
+# lives in the private 深度方略-Pro-Vue repo, which publishes
 # `ghcr.io/<owner>/quantdinger-frontend` on every `v*` tag. Override the tag
 # or image path via FRONTEND_IMAGE / IMAGE_TAG in a project-root `.env`.
 #
@@ -151,18 +151,18 @@ services:
   # Frontend (Nginx serving prebuilt SPA)
   # ========================
   # Default behaviour: pull the prebuilt multi-arch image from GHCR.
-  # Local iteration: clone QuantDinger-Vue into `./QuantDinger-Vue/`
+  # Local iteration: clone 深度方略-Pro-Vue into `./深度方略-Pro-Vue/`
   # (gitignored) and layer the build override on top:
   #   docker compose -f docker-compose.yml -f docker-compose.build.yml up --build
   # The `build:` block lives in docker-compose.build.yml so users who only
-  # pull never need the `./QuantDinger-Vue/` directory to exist (Compose
+  # pull never need the `./深度方略-Pro-Vue/` directory to exist (Compose
   # validates build context paths eagerly when `build:` is present).
   frontend:
     # Tag resolution (highest precedence wins):
     #   FRONTEND_TAG   — per-side override, decouples FE from BE
     #   IMAGE_TAG      — unified knob, sets both FE and BE (BE only relevant in ghcr.yml)
     #   latest         — fallback; pin semver in project-root .env (e.g. IMAGE_TAG=3.0.10)
-    image: ${FRONTEND_IMAGE:-ghcr.io/brokermr810/quantdinger-frontend}:${FRONTEND_TAG:-${IMAGE_TAG:-latest}}
+    image: ${FRONTEND_IMAGE:-ghcr.io/503496348-ops/quantdinger-frontend}:${FRONTEND_TAG:-${IMAGE_TAG:-latest}}
     pull_policy: always
     container_name: quantdinger-frontend
     restart: unless-stopped

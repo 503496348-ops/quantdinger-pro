@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 #
-# QuantDinger interactive installer for Linux and macOS.
+# 深度方略-Pro interactive installer for Linux and macOS.
 #
 # Usage:
-#   curl -fsSL https://raw.githubusercontent.com/brokermr810/QuantDinger/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/install.sh | bash
 #
 # Custom install directory:
-#   curl -fsSL https://raw.githubusercontent.com/brokermr810/QuantDinger/main/install.sh | bash -s -- /opt/quantdinger
+#   curl -fsSL https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/install.sh | bash -s -- /opt/quantdinger
 #
 # Optional environment overrides:
 #   QUANTDINGER_INSTALL_REF=main
@@ -33,7 +33,7 @@ fi
 
 INSTALL_DIR="${1:-${QUANTDINGER_INSTALL_DIR:-$HOME/quantdinger}}"
 INSTALL_REF="${QUANTDINGER_INSTALL_REF:-main}"
-GITHUB_RAW="https://raw.githubusercontent.com/brokermr810/QuantDinger/${INSTALL_REF}"
+GITHUB_RAW="https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/${INSTALL_REF}"
 COMPOSE_FILE="docker-compose.yml"
 BACKEND_ENV="backend.env"
 ROOT_ENV=".env"
@@ -135,7 +135,7 @@ random_hex() {
 }
 
 check_prerequisites() {
-    say "${BLUE}QuantDinger installer${NC}"
+    say "${BLUE}深度方略-Pro installer${NC}"
     say "Install directory: ${INSTALL_DIR}"
     say "Source ref: ${INSTALL_REF}"
     say ""
@@ -278,7 +278,7 @@ wait_for_backend() {
 
 print_summary() {
     say ""
-    say "${GREEN}QuantDinger is ready.${NC}"
+    say "${GREEN}深度方略-Pro is ready.${NC}"
     say ""
     say "Web UI:      http://localhost:${FRONTEND_PORT_VALUE}"
     say "API:         http://127.0.0.1:${BACKEND_PORT_VALUE##*:}"

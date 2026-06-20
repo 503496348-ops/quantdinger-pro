@@ -1,4 +1,4 @@
-# QuantDinger Changelog
+# 深度方略-Pro Changelog
 
 This document records version updates, new features, bug fixes, and database migration instructions.
 
@@ -23,7 +23,7 @@ Standalone MCP server release (install: `pip install quantdinger-mcp==0.2.0` / `
 - Trading (`quick-trade/*`) and admin APIs remain **not exposed** via MCP
 
 ### Requires
-- QuantDinger backend with Agent Gateway `/api/agent/v1` (indicator routes from this repo)
+- 深度方略-Pro backend with Agent Gateway `/api/agent/v1` (indicator routes from this repo)
 - Agent token scopes: **R + W + B** recommended for full indicator workflow
 
 ---
@@ -84,7 +84,7 @@ No standalone `v3_*.sql` files remain in the repository.
 ### ⚠️ Upgrade Notes
 
 1. **Backend**: `docker compose up -d --build backend` (or restart) so new routes (`/api/users/login-logs`) and `login_notify` logic are loaded — `restart` alone is not enough if the image was built before this tag.
-2. **Frontend**: rebuild or run `npm run dev` with current `QuantDinger-Vue-src`; hard-refresh Profile to see the Login history tab.
+2. **Frontend**: rebuild or run `npm run dev` with current `深度方略-Pro-Vue-src`; hard-refresh Profile to see the Login history tab.
 3. **SMTP**: login alert emails require working `SMTP_*` env vars; in-app alerts require browser channel enabled in notification settings.
 4. **Bootstrap admin**: if you need to re-test the initial-password prompt, set `password_changed_at = NULL` only for `id = (SELECT MIN(id) FROM qd_users)`.
 
@@ -95,7 +95,7 @@ No standalone `v3_*.sql` files remain in the repository.
 | Login notify | `backend_api_python/app/services/login_notify.py` |
 | Auth hooks | `backend_api_python/app/routes/auth.py` |
 | Login logs API | `backend_api_python/app/routes/user.py` |
-| Profile UI | `QuantDinger-Vue-src/src/views/profile/index.vue` |
+| Profile UI | `深度方略-Pro-Vue-src/src/views/profile/index.vue` |
 | Schema | `backend_api_python/migrations/init.sql` |
 | Sandbox | `backend_api_python/app/utils/safe_exec.py` |
 | HTX V5 | `backend_api_python/app/services/live_trading/htx_v5.py`, `htx.py` |
@@ -238,8 +238,8 @@ Production screenshots surfaced two real issues, **fixed in the same version**:
 | `backend_api_python/migrations/init.sql` | `qd_usdt_orders` new columns + partial unique index + self-heal migration |
 | `backend_api_python/env.example` | New env vars (4-chain addresses / explorer keys / suffix precision) |
 | `backend_api_python/app/routes/billing.py` | New `/usdt/chains`; `/usdt/create` accepts `chain` param |
-| `QuantDinger-Vue-src/src/views/billing/index.vue` | Chain selection modal + URI QR + suffix highlight |
-| `QuantDinger-Vue-src/src/api/billing.js` | `listUsdtChains()` / `createUsdtOrder(plan, chain)` |
+| `深度方略-Pro-Vue-src/src/views/billing/index.vue` | Chain selection modal + URI QR + suffix highlight |
+| `深度方略-Pro-Vue-src/src/api/billing.js` | `listUsdtChains()` / `createUsdtOrder(plan, chain)` |
 | `backend_api_python/tests/test_usdt_payment_chains.py` | 15 new unit tests |
 
 ---
@@ -251,7 +251,7 @@ This release merges two weeks of work: **more rigorous backtesting**, **easier m
 ### 🚀 New Features
 
 #### Alpaca Markets adapter (US stocks / ETF / crypto · paper + live)
-Third **traditional broker** integrated into QuantDinger, on par with IBKR / MT5 (from [PR #101](https://github.com/brokermr810/QuantDinger/pull/101)):
+Third **traditional broker** integrated into 深度方略-Pro, on par with IBKR / MT5 (from [PR #101](https://github.com/503496348-ops/quantdinger-pro/pull/101)):
 - **Coverage**: US stocks, ETFs, crypto spot; both paper (`paper-api.alpaca.markets`) and live (`api.alpaca.markets`) accounts
 - **Adapter**: `backend_api_python/app/services/alpaca_trading/` (client / symbols / error normalization / OHLCV)
 - **Routes**: `/api/alpaca/connect|status|account|positions|orders|symbols`
@@ -281,7 +281,7 @@ Fixes a long-silent overfitting trap (smart tuning +36% headline on 70% train se
 - Backend `ExperimentRunnerService._build_best_output` exposes `oosSummary` / `oosScore` / `oosDegradation` / `oosOverfit` to frontend
 
 #### Crypto timeframe backend resample
-When an exchange lacks a native timeframe (e.g. OKX has no 30m), backend fetches finer OHLCV and exchange-aligned resample. Frontend unchanged; 13 new unit tests (from [PR #104](https://github.com/brokermr810/QuantDinger/pull/104)).
+When an exchange lacks a native timeframe (e.g. OKX has no 30m), backend fetches finer OHLCV and exchange-aligned resample. Frontend unchanged; 13 new unit tests (from [PR #104](https://github.com/503496348-ops/quantdinger-pro/pull/104)).
 
 ### 🛠️ Engineering Improvements
 
@@ -329,7 +329,7 @@ ESLint green on all touched `.vue` / `.js` files.
 
 - **Zero breaking changes**: all backend routes, env vars, DB schema backward compatible
 - **Database**: first startup auto-applies `migrations/init.sql`; if PG user is not table owner, startup banner points to `ALTER TABLE ... OWNER TO <user>;`
-- **Frontend**: build `QuantDinger-Vue-src` and replace `frontend/dist` (repo `frontend/dist` includes this build)
+- **Frontend**: build `深度方略-Pro-Vue-src` and replace `frontend/dist` (repo `frontend/dist` includes this build)
 - **Alpaca**: add `alpaca-py>=0.30.0` to production `requirements.txt`, or `pip install alpaca-py` locally (already in `backend_api_python/requirements.txt`)
 
 ### 🗂️ Files Changed Overview
@@ -342,7 +342,7 @@ ESLint green on all touched `.vue` / `.js` files.
 
 ## V3.1.0 (2026-05-02) — AI Agent Gateway / MCP HTTP / SSE progress stream / Admin UI
 
-Extends QuantDinger from a **Web product for human users only** to a **dual-stack product for humans and AI agents**. Equips Agent runtimes like OpenClaw / NanoBot / Claude Code / Cursor / Codex with: a controlled HTTP gateway, scope-based fine-grained authorization, async jobs + live progress, MCP access, Admin ops panel, and a machine-readable contract (OpenAPI 3.0). **All Agent entry points deny live trading by default** — T-class (Trading) tokens use the paper order book even when granted to agents; real exchange access requires an explicit server-level switch.
+Extends 深度方略-Pro from a **Web product for human users only** to a **dual-stack product for humans and AI agents**. Equips Agent runtimes like OpenClaw / NanoBot / Claude Code / Cursor / Codex with: a controlled HTTP gateway, scope-based fine-grained authorization, async jobs + live progress, MCP access, Admin ops panel, and a machine-readable contract (OpenAPI 3.0). **All Agent entry points deny live trading by default** — T-class (Trading) tokens use the paper order book even when granted to agents; real exchange access requires an explicit server-level switch.
 
 ### 🚀 New Features
 
@@ -400,7 +400,7 @@ End-to-end architecture diagram at top of README (`docs/screenshots/architecture
 ### 🛠️ Tooling / Docs
 
 - `docs/agent/AGENT_ENVIRONMENT_DESIGN.md` — three-layer contract (Documentation → Command → Machine Interface) for **code-writing** Agents (Cursor / Claude Code / Codex)
-- `docs/agent/AI_INTEGRATION_DESIGN.md` — Agent design doc consuming QuantDinger as a **product** (personas, capability classes, security, roadmap, progress table). Currently v0.3
+- `docs/agent/AI_INTEGRATION_DESIGN.md` — Agent design doc consuming 深度方略-Pro as a **product** (personas, capability classes, security, roadmap, progress table). Currently v0.3
 - `docs/agent/AGENT_QUICKSTART.md` — ops manual: token issuance, `/whoami`, market data, backtest, SSE watch, MCP setup with step-by-step `curl` examples
 - `docs/agent/agent-openapi.json` — OpenAPI 3.0 contract; all `/api/agent/v1/...` paths + `x-scope-class` extension
 - `.cursor/skills/quantdinger-agent-workflow/SKILL.md` — Skill for Cursor / Claude Code: red lines, entry points, validation in this repo
@@ -432,7 +432,7 @@ This release adds 4 tables + 1 JSONB column, all **auto-created idempotently** b
 
 ```sql
 -- ============================================================
--- QuantDinger V3.1.0 Database Migration
+-- 深度方略-Pro V3.1.0 Database Migration
 -- Agent Gateway: tokens / async jobs / audit / paper orders
 -- ============================================================
 
@@ -527,7 +527,7 @@ CREATE TABLE IF NOT EXISTS qd_agent_paper_orders (
 CREATE INDEX IF NOT EXISTS idx_agent_paper_orders_user  ON qd_agent_paper_orders(user_id, created_at DESC);
 CREATE INDEX IF NOT EXISTS idx_agent_paper_orders_token ON qd_agent_paper_orders(agent_token_id);
 
-DO $$ BEGIN RAISE NOTICE '✅ QuantDinger V3.1.0 agent gateway schema migration completed!'; END $$;
+DO $$ BEGIN RAISE NOTICE '✅ 深度方略-Pro V3.1.0 agent gateway schema migration completed!'; END $$;
 ```
 
 **Docker one-liner example:**
@@ -566,7 +566,7 @@ docker compose exec -T postgres psql -U quantdinger -d quantdinger -f /tmp/migra
 - `mcp_server/src/quantdinger_mcp/{__init__.py, server.py}` — `FastMCP` + `httpx`, three transports via env
 - `mcp_server/tests/test_transport_resolution.py`
 
-**Frontend (`QuantDinger-Vue-src/` + synced to `frontend/dist/`):**
+**Frontend (`深度方略-Pro-Vue-src/` + synced to `frontend/dist/`):**
 - `src/api/agent.js` — Agent admin API client
 - `src/views/agent-tokens/index.vue` — Tokens / Audit dual-tab page
 - `src/config/router.config.js` — new route `/agent-tokens`, `permission: ['admin']`
@@ -618,7 +618,7 @@ All 9 locale files vs `zh-CN` baseline: **missing = 0** ✅
 - **`scripts/i18n-fill-ai.js`** — incremental AI translation. DeepSeek / Anthropic / OpenAI / OpenRouter; batch (default 80) + concurrency (default 6) + local cache (`scripts/.i18n-cache/`) + auto backup (`*.js.bak`); safe append write-back. Failed batches: 3 retries + partial retain. Preserves `{foo}`, `<code>…</code>`, `\n`, HTML tags, `BTC/ETH/USDT/AI/MT5`, etc.
 - **`scripts/i18n-patch-specials.js`** — one-shot fill for keys AI script misses: empty strings, nested objects (`trading-assistant.brokerNames`), Chinese measure-word singles (`dashboard.unit.trades` / `.strategies` left empty in ES/TH/VI)
 - **`scripts/README.md`** — toolchain docs: usage, API keys, cost estimates, quality tips
-- **`.gitignore`** — ignore `scripts/.i18n-cache/` and `QuantDinger-Vue-src/src/locales/lang/*.bak`
+- **`.gitignore`** — ignore `scripts/.i18n-cache/` and `深度方略-Pro-Vue-src/src/locales/lang/*.bak`
 
 ### Translation quality
 
@@ -634,7 +634,7 @@ None.
 
 ### 📦 Files Changed
 
-- `QuantDinger-Vue-src/src/locales/lang/{ar-SA,de-DE,en-US,fr-FR,ja-JP,ko-KR,th-TH,vi-VN,zh-TW}.js`
+- `深度方略-Pro-Vue-src/src/locales/lang/{ar-SA,de-DE,en-US,fr-FR,ja-JP,ko-KR,th-TH,vi-VN,zh-TW}.js`
 - `scripts/i18n-diff.js`、`scripts/i18n-fill-ai.js`、`scripts/i18n-patch-specials.js`、`scripts/README.md`
 - `.gitignore`
 
@@ -667,10 +667,10 @@ No new columns/tables; code-only fixes. Existing deployments **need no SQL**.
 
 - `backend_api_python/app/services/strategy.py` — `update_strategy` merge, `_compute_runtime_metrics`, list/detail runtime metrics
 - `backend_api_python/app/services/trading_executor.py` — `_script_orders_to_execution_signals` USDT→qty, `_hydrate_script_ctx_from_positions` balance/equity refresh
-- `QuantDinger-Vue-src/src/views/trading-bot/components/BotCreateWizard.vue` — martingale/trend forced market orders
-- `QuantDinger-Vue-src/src/views/trading-bot/components/botScriptTemplates.js` — grid dual budget, DCA time-based interval + external close reset
-- `QuantDinger-Vue-src/src/views/trading-bot/components/configs/GridConfig.vue`, `DCAConfig.vue` — param validation
-- `QuantDinger-Vue-src/src/locales/lang/*.js` — 4 new validation strings × 10 languages
+- `深度方略-Pro-Vue-src/src/views/trading-bot/components/BotCreateWizard.vue` — martingale/trend forced market orders
+- `深度方略-Pro-Vue-src/src/views/trading-bot/components/botScriptTemplates.js` — grid dual budget, DCA time-based interval + external close reset
+- `深度方略-Pro-Vue-src/src/views/trading-bot/components/configs/GridConfig.vue`, `DCAConfig.vue` — param validation
+- `深度方略-Pro-Vue-src/src/locales/lang/*.js` — 4 new validation strings × 10 languages
 
 ---
 
@@ -696,7 +696,7 @@ No new columns/tables; code-only fixes. Existing deployments **need no SQL**.
   - Backend `_simulate_trading_mtf` adds `bar_time` per trade — floor exec_tf to signal TF for **chart bar** start (UTC, `'%Y-%m-%d %H:%M'`)
   - Frontend `renderBacktestSignals` **prefers `trade.bar_time`**; nearest → **floor-snap** (last bar containing time) — eliminates ±1 bar offset
   - Non-MTF unchanged: `trade.time` equals signal bar time; fallback to `trade.time` still correct
-  - Files: `backend_api_python/app/services/backtest.py`, `QuantDinger-Vue-src/src/views/indicator-ide/index.vue`
+  - Files: `backend_api_python/app/services/backtest.py`, `深度方略-Pro-Vue-src/src/views/indicator-ide/index.vue`
 
 ### 🗄️ Database Migration
 
@@ -745,7 +745,7 @@ SQL
 
 ### 🎨 Frontend / i18n
 
-- `QuantDinger-Vue-src/package.json`, `src/config/defaultSettings.js`, `src/layouts/BasicLayout.vue` version `3.0.1 → 3.0.2`; `README.md` and `docs/README_CN.md` badges synced
+- `深度方略-Pro-Vue-src/package.json`, `src/config/defaultSettings.js`, `src/layouts/BasicLayout.vue` version `3.0.1 → 3.0.2`; `README.md` and `docs/README_CN.md` badges synced
 - `zh-CN / zh-TW / en-US`: 12 new `community.sync*` / `community.hasUpdate` / `community.already_latest` i18n keys; other locales English fallback
 - Re-ran `npm run build`, synced `dist/` to `frontend/dist/`, `docker compose build frontend`
 - **Patch**: after Buy/Sell marker fix, again `npm run build` + sync `frontend/dist/` + `docker compose build backend frontend && up -d backend frontend`; no extra DB changes
@@ -795,7 +795,7 @@ docker compose exec -T postgres psql -U quantdinger -d quantdinger -f /tmp/migra
 ## V3.0.1 (2026-04-05) — Frontend / docs
 
 - **Frontend version**: private Vue repo `package.json`, footer display, and `frontend/VERSION` unified at **3.0.1**.
-- **Docs**: root `README.md` and `docs/README_CN.md` add QuantDinger exchange referral signup links (same as Profile “Open account”); version badge → 3.0.1.
+- **Docs**: root `README.md` and `docs/README_CN.md` add 深度方略-Pro exchange referral signup links (same as Profile “Open account”); version badge → 3.0.1.
 - **Backtest Center**: dark theme icon and “Add symbol” modal styling aligned (`a-icon`, chart title area, Modal mount layer).
 
 ---
@@ -826,7 +826,7 @@ docker compose exec -T postgres psql -U quantdinger -d quantdinger -f /tmp/migra
 
 ```sql
 -- ============================================================
--- QuantDinger V2.2.4 Database Migration
+-- 深度方略-Pro V2.2.4 Database Migration
 -- Strategy Backtest Persistence Upgrade
 -- ============================================================
 
@@ -893,7 +893,7 @@ CREATE INDEX IF NOT EXISTS idx_backtest_equity_points_run_id ON qd_backtest_equi
 
 ```sql
 -- ============================================================
--- QuantDinger V2.2.3 — qd_users.timezone (user profile timezone)
+-- 深度方略-Pro V2.2.3 — qd_users.timezone (user profile timezone)
 -- ============================================================
 
 DO $$
@@ -951,7 +951,7 @@ ALTER TABLE qd_users ADD COLUMN IF NOT EXISTS timezone VARCHAR(64) DEFAULT '';
 
 ```sql
 -- ============================================================
--- QuantDinger V2.2.2 Database Migration
+-- 深度方略-Pro V2.2.2 Database Migration
 -- Polymarket Prediction Markets Integration
 -- ============================================================
 
@@ -1028,7 +1028,7 @@ CREATE INDEX IF NOT EXISTS idx_polymarket_opp_asset ON qd_polymarket_asset_oppor
 -- Migration Complete
 DO $$
 BEGIN
-    RAISE NOTICE '✅ QuantDinger V2.2.2 database migration completed!';
+    RAISE NOTICE '✅ 深度方略-Pro V2.2.2 database migration completed!';
 END $$;
 ```
 
@@ -1126,7 +1126,7 @@ END $$;
 
 ```sql
 -- ============================================================
--- QuantDinger V2.2.1 Database Migration
+-- 深度方略-Pro V2.2.1 Database Migration
 -- Membership, USDT Payment, VIP Free Indicators
 -- ============================================================
 
@@ -1236,7 +1236,7 @@ CREATE INDEX IF NOT EXISTS idx_quick_trades_created ON qd_quick_trades(created_a
 -- Migration Complete
 DO $$
 BEGIN
-    RAISE NOTICE '✅ QuantDinger V2.2.1 database migration completed!';
+    RAISE NOTICE '✅ 深度方略-Pro V2.2.1 database migration completed!';
 END $$;
 ```
 
@@ -1307,7 +1307,7 @@ See `docs/CROSS_SECTIONAL_STRATEGY_GUIDE_CN.md` or `docs/CROSS_SECTIONAL_STRATEG
 
 ```sql
 -- ============================================================
--- QuantDinger V2.1.3 Database Migration
+-- 深度方略-Pro V2.1.3 Database Migration
 -- Cross-Sectional Strategy Support
 -- ============================================================
 
@@ -1476,7 +1476,7 @@ output = {
 
 ```sql
 -- ============================================================
--- QuantDinger V2.1.1 Database Migration
+-- 深度方略-Pro V2.1.1 Database Migration
 -- ============================================================
 
 -- 1. AI Analysis Memory Table
@@ -1657,7 +1657,7 @@ END $$;
 -- Migration Complete
 DO $$
 BEGIN
-    RAISE NOTICE '✅ QuantDinger V2.1.1 database migration completed!';
+    RAISE NOTICE '✅ 深度方略-Pro V2.1.1 database migration completed!';
 END $$;
 ```
 

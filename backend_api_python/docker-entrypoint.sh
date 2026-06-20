@@ -1,11 +1,11 @@
 #!/bin/sh
-# QuantDinger Docker Entrypoint Script
+# 深度方略-Pro Docker Entrypoint Script
 # Checks and validates SECRET_KEY before starting the application
 
 set -e
 
 echo "============================================"
-echo "  QuantDinger Backend - Starting..."
+echo "  深度方略-Pro Backend - Starting..."
 echo "============================================"
 
 # Check if .env file exists

@@ -1,11 +1,11 @@
-# MCP Setup — connect Cursor / Claude Code / Codex to QuantDinger
+# MCP Setup — connect Cursor / Claude Code / Codex to 深度方略-Pro
 
 This is the detailed setup guide for wiring an MCP-capable AI client (Cursor,
-Claude Code, Codex desktop, OpenClaw, NanoBot, …) to a QuantDinger backend.
+Claude Code, Codex desktop, OpenClaw, NanoBot, …) to a 深度方略-Pro backend.
 The root [`README`](../../README.md) gives the 30-second pitch; everything
 below is the actual recipe.
 
-The QuantDinger backend exposes an **Agent Gateway** at `/api/agent/v1`, and a
+The 深度方略-Pro backend exposes an **Agent Gateway** at `/api/agent/v1`, and a
 small MCP server (published on PyPI as
 [`quantdinger-mcp`](https://pypi.org/project/quantdinger-mcp/)) wraps that
 gateway as Model Context Protocol tools. After one human-issued token, your AI
@@ -27,7 +27,7 @@ value of `QUANTDINGER_BASE_URL` changes.
 
 ### Path A · Hosted ([ai.quantdinger.com](https://ai.quantdinger.com)) — 30 seconds
 
-Best for: trying QuantDinger from Cursor / Claude Code without installing
+Best for: trying 深度方略-Pro from Cursor / Claude Code without installing
 anything; demos; research notebooks against shared datasets.
 
 1. Sign up at [ai.quantdinger.com](https://ai.quantdinger.com).
@@ -170,7 +170,7 @@ scope class, status code, and duration.
 
 ---
 
-## Using QuantDinger as a *coding* agent context
+## Using 深度方略-Pro as a *coding* agent context
 
 If you're editing this repo with Cursor / Claude Code / Codex, the repo also
 ships a Cursor Skill at

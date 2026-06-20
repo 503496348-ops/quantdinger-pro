@@ -2560,7 +2560,7 @@ class PendingOrderWorker:
                 symbol=normalized_symbol,
                 side=action,
                 volume=amount,
-                comment="QuantDinger",
+                comment="深度方略-Pro",
             )
 
             if not result.success:

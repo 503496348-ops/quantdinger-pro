@@ -1,7 +1,7 @@
 """
 Symbol Mapping and Conversion
 
-Converts QuantDinger system symbols to IB contract format.
+Converts 深度方略-Pro system symbols to IB contract format.
 """
 
 from typing import Tuple, Optional

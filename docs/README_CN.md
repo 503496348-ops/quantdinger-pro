@@ -1,9 +1,9 @@
 <div align="center">
-  <a href="https://github.com/brokermr810/QuantDinger">
-    <img src="screenshots/logo.jpg" alt="QuantDinger Logo" width="220" height="220">
+  <a href="https://github.com/503496348-ops/quantdinger-pro">
+    <img src="screenshots/logo.jpg" alt="深度方略-Pro Logo" width="220" height="220">
   </a>
 
-  <h1>QuantDinger</h1>
+  <h1>深度方略-Pro</h1>
   <h3>开源 AI 量化交易基础设施层</h3>
   <p><strong>将交易想法变成 Python 策略、回测、模拟盘与实盘——全部在一套自托管栈中完成。</strong></p>
   <p><em>AI 研究 → 策略代码 → 回测 → 模拟/实盘执行 → 监控</em></p>
@@ -32,28 +32,28 @@
       &nbsp;
       <a href="https://youtube.com/@quantdinger"><img src="https://img.shields.io/badge/YouTube-%40quantdinger-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
       &nbsp;
-      <a href="https://x.com/QuantDinger_EN"><img src="https://img.shields.io/badge/X-%40QuantDinger_EN-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+      <a href="https://x.com/深度方略-Pro_EN"><img src="https://img.shields.io/badge/X-%40深度方略-Pro_EN-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
     </p>
   </div>
 
   <p style="margin-top: 1.45rem; margin-bottom: 10px;">
     <a href="../LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg?style=flat-square&logo=apache" alt="License"></a>
-    <img src="https://img.shields.io/github/v/release/brokermr810/QuantDinger?style=flat-square&color=orange&label=Version" alt="Version">
+    <img src="https://img.shields.io/github/v/release/503496348-ops/quantdinger-pro?style=flat-square&color=orange&label=Version" alt="Version">
     <img src="https://img.shields.io/badge/Python-3.10%2B%20%7C%20Docker%20镜像%203.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
     <img src="https://img.shields.io/badge/Docker-Compose%20Ready-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
     <img src="https://img.shields.io/badge/Frontend-预构建-1f8b4c?style=flat-square" alt="Frontend">
     <img src="https://img.shields.io/badge/Agent%20Gateway-MCP%20Ready-6f42c1?style=flat-square" alt="Agent Gateway">
     <img src="https://img.shields.io/badge/PostgreSQL-16-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-    <img src="https://img.shields.io/github/stars/brokermr810/QuantDinger?style=flat-square&logo=github" alt="Stars">
+    <img src="https://img.shields.io/github/stars/503496348-ops/quantdinger-pro?style=flat-square&logo=github" alt="Stars">
   </p>
   <p style="margin: 10px 0 12px;">
     <a href="https://aws.amazon.com/marketplace/pp/prodview-naanrb7d2mbc6"><img src="https://img.shields.io/badge/AWS%20Marketplace-AMI%20%7C%20CentOS%209-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="通过 AWS Marketplace 部署（ThinkCloud CentOS 9 AMI）"></a>
   </p>
   <p style="margin: 12px 0 10px;">
-    <a href="https://oosmetrics.com/repo/brokermr810/QuantDinger"><img src="https://api.oosmetrics.com/api/v1/badge/achievement/4991ab54-52d2-46d4-a03a-67b47b61ae4b.svg" alt="oosmetrics — Training 类第 7 名（2026-04-25）"></a>
+    <a href="https://oosmetrics.com/repo/503496348-ops/quantdinger-pro"><img src="https://api.oosmetrics.com/api/v1/badge/achievement/4991ab54-52d2-46d4-a03a-67b47b61ae4b.svg" alt="oosmetrics — Training 类第 7 名（2026-04-25）"></a>
   </p>
   <p style="margin-top: 14px;">
-    <a href="https://www.producthunt.com/products/quantdinger/launches/quantdinger?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-quantdinger" target="_blank" rel="noopener noreferrer"><img alt="QuantDinger — 本地优先的开源 AI 量化工作台 | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1057439&amp;theme=light&amp;t=1777556016131"></a>
+    <a href="https://www.producthunt.com/products/quantdinger/launches/quantdinger?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-quantdinger" target="_blank" rel="noopener noreferrer"><img alt="深度方略-Pro — 本地优先的开源 AI 量化工作台 | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1057439&amp;theme=light&amp;t=1777556016131"></a>
   </p>
 </div>
 
@@ -61,7 +61,7 @@
 
 ## 目录
 
-[两分钟试用](#两分钟试用) · [为什么选择 QuantDinger](#为什么选择-quantdinger) · [安全模型](#安全模型) · [技术亮点](#技术亮点) · [相关仓库](#相关仓库) · [MCP 与 Agent 网关](#mcp-agent-gateway) · [产品概览](#产品概览) · [功能一览](#功能一览) · [视觉导览](#视觉导览) · [架构](#架构) · [安装](#安装与首次运行) · [文档](#文档导航) · [常见问题](#常见问题) · [许可](#许可与商业说明)
+[两分钟试用](#两分钟试用) · [为什么选择 深度方略-Pro](#为什么选择-quantdinger) · [安全模型](#安全模型) · [技术亮点](#技术亮点) · [相关仓库](#相关仓库) · [MCP 与 Agent 网关](#mcp-agent-gateway) · [产品概览](#产品概览) · [功能一览](#功能一览) · [视觉导览](#视觉导览) · [架构](#架构) · [安装](#安装与首次运行) · [文档](#文档导航) · [常见问题](#常见问题) · [许可](#许可与商业说明)
 
 ---
 
@@ -72,7 +72,7 @@
 **前置条件：** [Docker](https://docs.docker.com/get-docker/) + Compose v2（Windows/macOS 用 Docker Desktop）。**不需要 Node.js**。
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/brokermr810/QuantDinger/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/install.sh | bash
 ```
 
 默认安装到 `~/quantdinger`（自定义：`… | bash -s -- /opt/quantdinger`）。重复执行同一命令可拉取最新镜像并重启。
@@ -82,11 +82,11 @@ curl -fsSL https://raw.githubusercontent.com/brokermr810/QuantDinger/main/instal
 <details>
 <summary><b>Windows、手动克隆或镜像加速排错</b></summary>
 
-**Windows（PowerShell）** —— `git clone` 后目录名为 **`QuantDinger`**：
+**Windows（PowerShell）** —— `git clone` 后目录名为 **`深度方略-Pro`**：
 
 ```powershell
-git clone https://github.com/brokermr810/QuantDinger.git
-Set-Location QuantDinger
+git clone https://github.com/503496348-ops/quantdinger-pro.git
+Set-Location 深度方略-Pro
 Copy-Item backend_api_python\env.example -Destination backend_api_python\.env
 $key = & python -c "import secrets; print(secrets.token_hex(32))" 2>$null
 if (-not $key) { $key = & py -c "import secrets; print(secrets.token_hex(32))" 2>$null }
@@ -98,7 +98,7 @@ docker compose up -d
 **标准克隆（macOS / Linux）：**
 
 ```bash
-git clone https://github.com/brokermr810/QuantDinger.git && cd QuantDinger && cp backend_api_python/env.example backend_api_python/.env && chmod +x scripts/generate-secret-key.sh && ./scripts/generate-secret-key.sh && docker compose pull && docker compose up -d
+git clone https://github.com/503496348-ops/quantdinger-pro.git && cd 深度方略-Pro && cp backend_api_python/env.example backend_api_python/.env && chmod +x scripts/generate-secret-key.sh && ./scripts/generate-secret-key.sh && docker compose pull && docker compose up -d
 ```
 
 **`docker pull` 很慢（国内 / VPN）：** 在仓库根目录 `.env` 增加 `IMAGE_PREFIX=docker.m.daocloud.io/library/`，或配置 **Docker Desktop → Proxies**。
@@ -109,24 +109,24 @@ git clone https://github.com/brokermr810/QuantDinger.git && cd QuantDinger && cp
 
 ---
 
-## 为什么选择 QuantDinger
+## 为什么选择 深度方略-Pro
 
-| 传统做法 | QuantDinger |
+| 传统做法 | 深度方略-Pro |
 |----------|-------------|
 | ChatGPT 只生成代码 | 在同一栈里运行、回测并执行策略 |
 | TradingView + Jupyter + 交易所 bot 各自为政 | 从研究到执行，一套自托管栈 |
 | SaaS 平台托管你的 API 密钥 | 用户自有部署——你的基础设施，你的密钥 |
 | AI Agent 无 scope、无审计 | 带 scope 的 Agent Gateway、默认仅纸面、审计日志 |
 
-QuantDinger 是**可自托管、本地优先**的量化基础设施层——不是带买入按钮的聊天机器人。它在同一套生产级栈里统一 **多 LLM 研究**、**Python 原生策略引擎**、**服务端回测** 与 **多券商实盘**（10+ 加密货币 venue、IBKR、MT5、Alpaca），完全由你掌控。
+深度方略-Pro 是**可自托管、本地优先**的量化基础设施层——不是带买入按钮的聊天机器人。它在同一套生产级栈里统一 **多 LLM 研究**、**Python 原生策略引擎**、**服务端回测** 与 **多券商实盘**（10+ 加密货币 venue、IBKR、MT5、Alpaca），完全由你掌控。
 
 ## 安全模型
 
 - **Agent token 默认仅纸面** —— 实盘交易需服务端显式解锁。
 - **实盘执行需明确授权** —— token scope + 自托管栈上的 `AGENT_LIVE_TRADING_ENABLED`。
-- **交易所密钥留在用户自己的部署内** —— 自托管安装不由 QuantDinger SaaS 运营方持有。
+- **交易所密钥留在用户自己的部署内** —— 自托管安装不由 深度方略-Pro SaaS 运营方持有。
 - **每次 Agent 调用写入审计日志** —— 供自动化与合规审查的 append-only 审计链。
-- **QuantDinger 不提供投资建议** —— 软件仅用于合法的研究与执行；合规与风险由你自行负责。
+- **深度方略-Pro 不提供投资建议** —— 软件仅用于合法的研究与执行；合规与风险由你自行负责。
 
 ## API 文档
 
@@ -140,18 +140,18 @@ QuantDinger 是**可自托管、本地优先**的量化基础设施层——不�
 ---
 
 <div align="center">
-  <img src="screenshots/ezgif.com-animated-gif-maker.gif" alt="QuantDinger 快速演示：安装、登录、图表、AI 分析与策略工作流" width="920" style="border-radius: 12px; border: 1px solid #eaeef2;">
+  <img src="screenshots/ezgif.com-animated-gif-maker.gif" alt="深度方略-Pro 快速演示：安装、登录、图表、AI 分析与策略工作流" width="920" style="border-radius: 12px; border: 1px solid #eaeef2;">
   <p><sub><em>从零到跑通——图表、AI 研究与策略工作流，几分钟搞定。</em></sub></p>
 </div>
 
 <div align="center">
-  <img src="screenshots/architecture.png" alt="QuantDinger 系统架构：行情数据 → 指标 / 信号 / 策略 / 回测 / AI 分析 → 执行，闭环量化工作流（想法 → 指标 → 策略 → 回测 → 优化 → 执行 → 监控）" width="960">
+  <img src="screenshots/architecture.png" alt="深度方略-Pro 系统架构：行情数据 → 指标 / 信号 / 策略 / 回测 / AI 分析 → 执行，闭环量化工作流（想法 → 指标 → 策略 → 回测 → 优化 → 执行 → 监控）" width="960">
   <p><sub><em>闭环：<strong>AI 研究 → 策略代码 → 回测 → 模拟/实盘执行 → 监控</strong>——行情进，审计订单出。</em></sub></p>
 </div>
 
 ## 技术亮点
 
-| | QuantDinger 的差异化 |
+| | 深度方略-Pro 的差异化 |
 |---|---------------------|
 | **全栈量化 OS** | 图表、指标 IDE、AI 研究、回测、实盘机器人、快速交易、券商账户管理——一个产品，一个 Postgres 状态库。 |
 | **Agent 原生** | 一等公民 **Agent Gateway**（`/api/agent/v1`）+ PyPI 上的 **[`quantdinger-mcp`](https://pypi.org/project/quantdinger-mcp/)**——Cursor、Claude Code、Codex 可读行情、跑回测、下单（默认纸面），全链路审计。 |
@@ -167,8 +167,8 @@ QuantDinger 是**可自托管、本地优先**的量化基础设施层——不�
 **最轻——两个文件（无需 `git clone`）：**
 
 ```bash
-curl -O https://raw.githubusercontent.com/brokermr810/QuantDinger/main/docker-compose.ghcr.yml
-curl -o backend.env https://raw.githubusercontent.com/brokermr810/QuantDinger/main/backend_api_python/env.example
+curl -O https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/docker-compose.ghcr.yml
+curl -o backend.env https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/backend_api_python/env.example
 docker compose -f docker-compose.ghcr.yml pull
 docker compose -f docker-compose.ghcr.yml up -d
 ```
@@ -183,15 +183,15 @@ docker compose -f docker-compose.ghcr.yml up -d
 
 | 仓库 | 说明 |
 |------|------|
-| **[QuantDinger](https://github.com/brokermr810/QuantDinger)**（本仓库） | 后端（Flask/Python）、Compose 部署栈、文档 |
-| **[QuantDinger-Vue](https://github.com/brokermr810/QuantDinger-Vue)** | **Web 前端源码**（Vue）—— 打 `v*` tag 即自动构建并推送 `ghcr.io/brokermr810/quantdinger-frontend` |
-| **[QuantDinger-Mobile](https://github.com/brokermr810/QuantDinger-Mobile)** | **开源移动端**，连接你自托管或 SaaS 的同一套后端 |
+| **[深度方略-Pro](https://github.com/503496348-ops/quantdinger-pro)**（本仓库） | 后端（Flask/Python）、Compose 部署栈、文档 |
+| **[深度方略-Pro-Vue](https://github.com/503496348-ops/quantdinger-pro-Vue)** | **Web 前端源码**（Vue）—— 打 `v*` tag 即自动构建并推送 `ghcr.io/503496348-ops/quantdinger-frontend` |
+| **[深度方略-Pro-Mobile](https://github.com/503496348-ops/quantdinger-pro-Mobile)** | **开源移动端**，连接你自托管或 SaaS 的同一套后端 |
 
-**说明：** 只有想从 **QuantDinger-Vue** 自行构建 Web 时才需要 Node.js；默认 Docker 快速上手会直接拉取已发布镜像。
+**说明：** 只有想从 **深度方略-Pro-Vue** 自行构建 Web 时才需要 Node.js；默认 Docker 快速上手会直接拉取已发布镜像。
 
 <h2 id="mcp-agent-gateway">用 AI Agent 接入（Cursor / Claude Code / Codex / MCP）</h2>
 
-QuantDinger 自带 **Agent Gateway**（`/api/agent/v1`）和已发布到 PyPI 的轻量 **MCP 服务器**（[`quantdinger-mcp`](https://pypi.org/project/quantdinger-mcp/)）。签发一个 token，AI 客户端即可读行情、跑回测、管理策略，并按默认纸面规则下单——**不会接触你的交易所密钥与管理员 JWT**。
+深度方略-Pro 自带 **Agent Gateway**（`/api/agent/v1`）和已发布到 PyPI 的轻量 **MCP 服务器**（[`quantdinger-mcp`](https://pypi.org/project/quantdinger-mcp/)）。签发一个 token，AI 客户端即可读行情、跑回测、管理策略，并按默认纸面规则下单——**不会接触你的交易所密钥与管理员 JWT**。
 
 > 两条永远不退让的安全红线：每次 Agent 调用都会**写入审计日志**；交易类 token **默认仅纸面**，实盘需要服务器端 `AGENT_LIVE_TRADING_ENABLED=true` 与 token 上 `paper_only=false` **同时**满足。
 
@@ -258,7 +258,7 @@ QuantDinger 自带 **Agent Gateway**（`/api/agent/v1`）和已发布到 PyPI �
 
 **设计原则：** **行情采集**、**策略/回测计算**、**订单执行** 分层解耦——除非你显式上线策略，否则研究路径不会与真实资金共用代码。
 
-**栈结构：** Nginx 提供预构建 Vue SPA（`ghcr.io/brokermr810/quantdinger-frontend`）；**Flask + Gunicorn** API 承载策略、AI、计费与 Agent 服务；**PostgreSQL 16** 为系统记录库；**Redis 7** 支撑缓存与 Worker 协调。交易所、经纪商、LLM、支付通过 env 驱动适配器接入——换供应商无需 fork 核心代码。
+**栈结构：** Nginx 提供预构建 Vue SPA（`ghcr.io/503496348-ops/quantdinger-frontend`）；**Flask + Gunicorn** API 承载策略、AI、计费与 Agent 服务；**PostgreSQL 16** 为系统记录库；**Redis 7** 支撑缓存与 Worker 协调。交易所、经纪商、LLM、支付通过 env 驱动适配器接入——换供应商无需 fork 核心代码。
 
 **运行时流程：** 行情 → 指标/信号层 → 策略引擎 → 回测或实盘运行时 → venue 专属执行适配器；挂单由后台 Worker 派发，带健康检查与重试。
 
@@ -324,7 +324,7 @@ flowchart LR
 
 > **已经按 [两分钟试用](#两分钟试用) 跑起来了？** 直接跳过本节——只是把同样的流程拆成给首次部署、想搞懂每个配置项的人看的逐步清单。
 
-下文对应常见「本地部署」顺序：**准备宿主机 → 拉代码 → 配密钥 → 起栈 → 自检 → 加固 → 可选接入大模型**。**不需要 Node.js**：`frontend` 服务直接从 GHCR 拉取 `ghcr.io/brokermr810/quantdinger-frontend` 并由 Nginx 提供，无需本地构建。
+下文对应常见「本地部署」顺序：**准备宿主机 → 拉代码 → 配密钥 → 起栈 → 自检 → 加固 → 可选接入大模型**。**不需要 Node.js**：`frontend` 服务直接从 GHCR 拉取 `ghcr.io/503496348-ops/quantdinger-frontend` 并由 Nginx 提供，无需本地构建。
 
 ### 环境准备
 
@@ -338,8 +338,8 @@ flowchart LR
 ### 1）克隆仓库
 
 ```bash
-git clone https://github.com/brokermr810/QuantDinger.git
-cd QuantDinger
+git clone https://github.com/503496348-ops/quantdinger-pro.git
+cd 深度方略-Pro
 ```
 
 ### 2）创建后端配置（必做）
@@ -371,9 +371,9 @@ docker compose pull
 docker compose up -d
 ```
 
-- **`frontend`**：拉取 `ghcr.io/brokermr810/quantdinger-frontend:latest`，无需本地 Vue 目录。
+- **`frontend`**：拉取 `ghcr.io/503496348-ops/quantdinger-frontend:latest`，无需本地 Vue 目录。
 - **`backend`**：首次若无本地镜像，会从 `./backend_api_python` 自动构建。
-- 想用本地 Vue 源码做 UI 开发，请将 **QuantDinger-Vue** 克隆到 `./QuantDinger-Vue/`，并在命令中追加 `-f docker-compose.build.yml`（见下文 *从 Vue 源码构建前端*）。
+- 想用本地 Vue 源码做 UI 开发，请将 **深度方略-Pro-Vue** 克隆到 `./深度方略-Pro-Vue/`，并在命令中追加 `-f docker-compose.build.yml`（见下文 *从 Vue 源码构建前端*）。
 
 默认服务：**`postgres`**、**`redis`**、**`backend`**、**`frontend`**。
 
@@ -382,8 +382,8 @@ docker compose up -d
 后端与前端均为预构建多架构（amd64/arm64）镜像，无需 `git clone`：
 
 ```bash
-curl -O https://raw.githubusercontent.com/brokermr810/QuantDinger/main/docker-compose.ghcr.yml
-curl -o backend.env https://raw.githubusercontent.com/brokermr810/QuantDinger/main/backend_api_python/env.example
+curl -O https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/docker-compose.ghcr.yml
+curl -o backend.env https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/backend_api_python/env.example
 docker compose -f docker-compose.ghcr.yml pull
 docker compose -f docker-compose.ghcr.yml up -d
 ```
@@ -402,18 +402,18 @@ IMAGE_TAG=3.0.22
 # FRONTEND_IMAGE=ghcr.io/<你的fork>/quantdinger-frontend
 ```
 
-Tag 解析优先级：`BACKEND_TAG` / `FRONTEND_TAG` → `IMAGE_TAG` → compose 默认值 (`latest`)。无根目录 `.env` 时，两个 compose 文件都拉 `ghcr.io/brokermr810/quantdinger-{backend,frontend}:latest`。想固定到某个版本就设置 `IMAGE_TAG`（前后端一起）或 `BACKEND_TAG` / `FRONTEND_TAG`（单边）—— 可用 tag 见 [GitHub Releases](https://github.com/brokermr810/QuantDinger/releases)。
+Tag 解析优先级：`BACKEND_TAG` / `FRONTEND_TAG` → `IMAGE_TAG` → compose 默认值 (`latest`)。无根目录 `.env` 时，两个 compose 文件都拉 `ghcr.io/503496348-ops/quantdinger-{backend,frontend}:latest`。想固定到某个版本就设置 `IMAGE_TAG`（前后端一起）或 `BACKEND_TAG` / `FRONTEND_TAG`（单边）—— 可用 tag 见 [GitHub Releases](https://github.com/503496348-ops/quantdinger-pro/releases)。
 
 #### 备选方案：从 Vue 源码本地构建前端
 
-如果你有 **QuantDinger-Vue** 仓库的访问权限，想改 UI 源码（换主题、二开、调试），把它克隆到本仓根目录下的 `./QuantDinger-Vue/`（已 gitignore），让 Compose 直接从那里构建：
+如果你有 **深度方略-Pro-Vue** 仓库的访问权限，想改 UI 源码（换主题、二开、调试），把它克隆到本仓根目录下的 `./深度方略-Pro-Vue/`（已 gitignore），让 Compose 直接从那里构建：
 
 ```bash
-git clone https://github.com/brokermr810/QuantDinger-Vue.git QuantDinger-Vue
+git clone https://github.com/503496348-ops/quantdinger-pro-Vue.git 深度方略-Pro-Vue
 docker compose -f docker-compose.yml -f docker-compose.build.yml up -d --build
 ```
 
-主 `docker-compose.yml` 只声明拉镜像；override 文件 `docker-compose.build.yml` 额外加上本地 `build:` 块。不叠加 override 时，`./QuantDinger-Vue/` 不需要存在。想换源码路径就设 `FRONTEND_SRC_PATH=/abs/path/to/QuantDinger-Vue`，或者在根目录 `.env` 里加 `COMPOSE_FILE=docker-compose.yml:docker-compose.build.yml` 省掉长长的 `-f -f` 写法。本地构建出来的镜像 tag 仍走 `FRONTEND_TAG` / `IMAGE_TAG` 那套规则，跟其它服务无缝衔接，不用改其它配置。
+主 `docker-compose.yml` 只声明拉镜像；override 文件 `docker-compose.build.yml` 额外加上本地 `build:` 块。不叠加 override 时，`./深度方略-Pro-Vue/` 不需要存在。想换源码路径就设 `FRONTEND_SRC_PATH=/abs/path/to/深度方略-Pro-Vue`，或者在根目录 `.env` 里加 `COMPOSE_FILE=docker-compose.yml:docker-compose.build.yml` 省掉长长的 `-f -f` 写法。本地构建出来的镜像 tag 仍走 `FRONTEND_TAG` / `IMAGE_TAG` 那套规则，跟其它服务无缝衔接，不用改其它配置。
 
 ### 5）验证与登录
 
@@ -459,7 +459,7 @@ ATLASCLOUD_BASE_URL=https://api.atlascloud.ai/v1
 
 | 现象 | 排查 |
 |------|------|
-| `QuantDinger-Vue` 路径不存在 | 加了 `-f docker-compose.build.yml` 但未克隆 Vue 源码；去掉 override（直接 `docker compose up -d`），或先克隆到 `./QuantDinger-Vue/`。 |
+| `深度方略-Pro-Vue` 路径不存在 | 加了 `-f docker-compose.build.yml` 但未克隆 Vue 源码；去掉 override（直接 `docker compose up -d`），或先克隆到 `./深度方略-Pro-Vue/`。 |
 | 拉取 `redis`/`python`/`node` 失败、`content size of zero` | Docker 未走代理或镜像站异常；根目录 `.env` 设 `IMAGE_PREFIX=docker.m.daocloud.io/library/`，并在 Docker Desktop 配置 Proxies。 |
 | backend 立刻退出 | `SECRET_KEY` 仍为默认值，或 `.env` 语法错误；`docker compose logs backend`。 |
 | 浏览器打不开或 API 报错 | `FRONTEND_URL` / 访问域名不一致；本机防火墙或未映射端口。 |
@@ -492,7 +492,7 @@ IMAGE_PREFIX=docker.m.daocloud.io/library/
 
 ## 最小示例：Python 指标策略
 
-下面这种 Python 风格，就是 QuantDinger 的典型策略开发方式：
+下面这种 Python 风格，就是 深度方略-Pro 的典型策略开发方式：
 
 ```python
 # @param sma_short int 14 短期均线周期
@@ -564,7 +564,7 @@ output = {
 
 ## 策略开发模式
 
-QuantDinger 当前支持两种主要策略开发模式：
+深度方略-Pro 当前支持两种主要策略开发模式：
 
 ### IndicatorStrategy（指标策略）
 
@@ -590,7 +590,7 @@ QuantDinger 当前支持两种主要策略开发模式：
 ## 仓库结构
 
 ```text
-QuantDinger/
+深度方略-Pro/
 ├── backend_api_python/      # 开源后端源码
 │   ├── app/routes/          # REST 接口
 │   ├── app/services/        # AI、交易、计费、回测、集成能力
@@ -644,29 +644,29 @@ QuantDinger/
 
 ## 常见问题
 
-### QuantDinger 真的是可自托管的吗？
+### 深度方略-Pro 真的是可自托管的吗？
 
 是的。默认部署方式就是你自己的 Docker Compose 栈，数据库、Redis、环境变量、API 凭证和业务数据都由你自己控制。
 
-### QuantDinger 只适合做加密货币吗？
+### 深度方略-Pro 只适合做加密货币吗？
 
 不是。加密货币是核心场景之一，但平台也支持 IBKR / Alpaca 的美股 / ETF 链路（Alpaca 还支持加密货币）、MT5 的外汇链路。
 
 ### 我可以直接写 Python 策略吗？
 
-可以。QuantDinger 同时支持基于数据表的 `IndicatorStrategy` 和事件驱动的 `ScriptStrategy`。你也可以先让 AI 生成初稿，再自己继续修改。
+可以。深度方略-Pro 同时支持基于数据表的 `IndicatorStrategy` 和事件驱动的 `ScriptStrategy`。你也可以先让 AI 生成初稿，再自己继续修改。
 
 ### 它到底是研究工具还是实盘交易平台？
 
-两者都是。QuantDinger 想打通的是 AI 研究、图表、策略开发、回测、快速交易和实盘运营，而不是只做其中某一段。
+两者都是。深度方略-Pro 想打通的是 AI 研究、图表、策略开发、回测、快速交易和实盘运营，而不是只做其中某一段。
 
 ### 可以商用吗？
 
-后端为 **Apache 2.0**。**Web 前端源码**（[QuantDinger-Vue](https://github.com/brokermr810/QuantDinger-Vue)）适用单独的 source-available 条款—商用前请阅读并按需取得前端商业授权。**[移动端仓库](https://github.com/brokermr810/QuantDinger-Mobile)** 单独开源，许可以该仓库为准。
+后端为 **Apache 2.0**。**Web 前端源码**（[深度方略-Pro-Vue](https://github.com/503496348-ops/quantdinger-pro-Vue)）适用单独的 source-available 条款—商用前请阅读并按需取得前端商业授权。**[移动端仓库](https://github.com/503496348-ops/quantdinger-pro-Mobile)** 单独开源，许可以该仓库为准。
 
 ### 有移动端吗？
 
-有。见 **[QuantDinger-Mobile](https://github.com/brokermr810/QuantDinger-Mobile)**（开源），可连接你自托管或 SaaS 的同一后端。
+有。见 **[深度方略-Pro-Mobile](https://github.com/503496348-ops/quantdinger-pro-Mobile)**（开源），可连接你自托管或 SaaS 的同一后端。
 
 ## 交易所合作注册链接
 
@@ -695,7 +695,7 @@ QuantDinger/
 
 - 后端源代码采用 **Apache License 2.0**，见 [`../LICENSE`](../LICENSE)。
 - 当前仓库中的前端以**预构建文件**形式分发，用于一体化部署。
-- 前端源码单独公开在 [QuantDinger Frontend](https://github.com/brokermr810/QuantDinger-Vue)，并适用 **QuantDinger Frontend Source-Available License v1.0**。
+- 前端源码单独公开在 [深度方略-Pro Frontend](https://github.com/503496348-ops/quantdinger-pro-Vue)，并适用 **深度方略-Pro Frontend Source-Available License v1.0**。
 - 根据该前端许可证，非商业用途和符合条件的非营利用途可免费使用；商业用途需另行获得授权。
 - 商标、品牌、署名和水印相关规则单独管理，未经许可不得移除或修改，详见 [`../TRADEMARKS.md`](../TRADEMARKS.md)。
 
@@ -707,7 +707,7 @@ QuantDinger/
 
 ## 法律声明与合规提示
 
-QuantDinger 仅用于**合法**的研究、教育与合规交易场景；禁止用于欺诈、市场操纵、逃避制裁、洗钱等违法用途。部署与运营须遵守所在地法律法规及交易所规则。**本项目不提供法律、税务或投资建议。** 使用与误用所致损失与合规风险由使用者自行承担；在适用法律允许范围内，贡献者不对交易亏损、服务中断或监管后果承担责任。
+深度方略-Pro 仅用于**合法**的研究、教育与合规交易场景；禁止用于欺诈、市场操纵、逃避制裁、洗钱等违法用途。部署与运营须遵守所在地法律法规及交易所规则。**本项目不提供法律、税务或投资建议。** 使用与误用所致损失与合规风险由使用者自行承担；在适用法律允许范围内，贡献者不对交易亏损、服务中断或监管后果承担责任。
 
 ## 社区与支持
 
@@ -719,7 +719,7 @@ QuantDinger 仅用于**合法**的研究、教育与合规交易场景；禁止�
 
 - [贡献指南](../CONTRIBUTING.md)
 - [贡献者名单](../CONTRIBUTORS.md)
-- [问题反馈 / 功能建议](https://github.com/brokermr810/QuantDinger/issues)
+- [问题反馈 / 功能建议](https://github.com/503496348-ops/quantdinger-pro/issues)
 - Email: [support@quantdinger.com](mailto:support@quantdinger.com)
 
 ## 支持项目
@@ -730,11 +730,11 @@ QuantDinger 仅用于**合法**的研究、教育与合规交易场景；禁止�
 
 ## Star 趋势
 
-[![Star History Chart](https://api.star-history.com/svg?repos=brokermr810/QuantDinger&type=Date)](https://star-history.com/#brokermr810/QuantDinger&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=503496348-ops/quantdinger-pro&type=Date)](https://star-history.com/#503496348-ops/quantdinger-pro&Date)
 
 ## 致谢
 
-QuantDinger 建立在优秀的开源生态之上，特别感谢以下项目：
+深度方略-Pro 建立在优秀的开源生态之上，特别感谢以下项目：
 
 - [Flask](https://flask.palletsprojects.com/)
 - [Pandas](https://pandas.pydata.org/)
@@ -749,6 +749,6 @@ QuantDinger 建立在优秀的开源生态之上，特别感谢以下项目：
 
 ## P.S. 关于名字
 
-QuantDinger 是向物理学家 **[薛定谔（Erwin Schrödinger）](https://zh.wikipedia.org/wiki/%E5%9F%83%E5%B0%94%E6%B8%A9%C2%B7%E8%96%9B%E5%AE%9A%E8%B0%94)** 的一份小小致敬 —— 名字里的 "-dinger"，正是 "Schrödinger" 的尾巴。盒子里的猫是个思想实验；**每一条还没下单的策略**，都是它的小型版本 —— 在被市场执行之前，**既盈利也亏损**。回测打开盒子，实盘塌缩波函数。请谨慎下单。
+深度方略-Pro 是向物理学家 **[薛定谔（Erwin Schrödinger）](https://zh.wikipedia.org/wiki/%E5%9F%83%E5%B0%94%E6%B8%A9%C2%B7%E8%96%9B%E5%AE%9A%E8%B0%94)** 的一份小小致敬 —— 名字里的 "-dinger"，正是 "Schrödinger" 的尾巴。盒子里的猫是个思想实验；**每一条还没下单的策略**，都是它的小型版本 —— 在被市场执行之前，**既盈利也亏损**。回测打开盒子，实盘塌缩波函数。请谨慎下单。
 
-<p align="center"><sub>如果 QuantDinger 对你有帮助，欢迎点一个 GitHub Star。</sub></p>
+<p align="center"><sub>如果 深度方略-Pro 对你有帮助，欢迎点一个 GitHub Star。</sub></p>

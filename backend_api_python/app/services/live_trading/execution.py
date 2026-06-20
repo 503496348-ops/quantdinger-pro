@@ -428,7 +428,7 @@ def _place_mt5_order(
         symbol=normalized_symbol,
         side=action,
         volume=amount,
-        comment="QuantDinger",
+        comment="深度方略-Pro",
     )
 
     # Convert MT5Client result to LiveOrderResult format

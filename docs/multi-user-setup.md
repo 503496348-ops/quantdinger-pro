@@ -1,6 +1,6 @@
 # Multi-User System Setup Guide
 
-This guide explains how to configure QuantDinger for multi-user mode with PostgreSQL database.
+This guide explains how to configure 深度方略-Pro for multi-user mode with PostgreSQL database.
 
 ## Architecture Overview
 

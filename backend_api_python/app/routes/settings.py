@@ -138,14 +138,14 @@ CONFIG_SCHEMA = {
                 'key': 'BRAND_APP_NAME',
                 'label': 'App Name',
                 'type': 'text',
-                'default': 'QuantDinger',
+                'default': '深度方略-Pro',
                 'description': 'Product name shown in the browser tab title and footer copyright.'
             },
             {
                 'key': 'BRAND_COPYRIGHT',
                 'label': 'Footer Copyright',
                 'type': 'text',
-                'default': '© 2025-2026 QuantDinger. All rights reserved.',
+                'default': '© 2025-2026 深度方略-Pro. All rights reserved.',
                 'description': 'Plain-text copyright line shown at the bottom of every page.'
             },
             {
@@ -188,7 +188,7 @@ CONFIG_SCHEMA = {
                 'key': 'BRAND_CONTACT_EMAIL',
                 'label': 'Support Email',
                 'type': 'text',
-                'default': 'brokermr810@gmail.com',
+                'default': '503496348-ops@gmail.com',
                 'description': 'Public support email shown in the sidebar footer (mailto:).'
             },
             {
@@ -209,7 +209,7 @@ CONFIG_SCHEMA = {
                 'key': 'BRAND_CONTACT_FEATURE_REQUEST_URL',
                 'label': 'Feature Request URL',
                 'type': 'text',
-                'default': 'https://github.com/brokermr810/QuantDinger/issues',
+                'default': 'https://github.com/503496348-ops/quantdinger-pro/issues',
                 'description': 'Where to send users who want to file an issue or feature request.'
             },
         ]
@@ -653,7 +653,7 @@ CONFIG_SCHEMA = {
                 'type': 'select',
                 'options': ['tavily', 'gdelt', 'serpapi', 'google', 'bing', 'duckduckgo', 'none'],
                 'default': 'tavily',
-                'description': 'Primary news/web search provider used by AI analysis. QuantDinger falls back to configured providers, then GDELT and DuckDuckGo when available'
+                'description': 'Primary news/web search provider used by AI analysis. 深度方略-Pro falls back to configured providers, then GDELT and DuckDuckGo when available'
             },
             {
                 'key': 'SEARCH_MAX_RESULTS',
@@ -1747,13 +1747,13 @@ def get_public_config():
 # Default brand values. Used when the matching ENV var is empty or absent so a
 # fresh install still ships with sane copy / links instead of blanks.
 _BRAND_DEFAULTS = {
-    'app_name': 'QuantDinger',
-    'copyright': '© 2025-2026 QuantDinger. All rights reserved.',
-    'contact_email': 'brokermr810@gmail.com',
+    'app_name': '深度方略-Pro',
+    'copyright': '© 2025-2026 深度方略-Pro. All rights reserved.',
+    'contact_email': '503496348-ops@gmail.com',
     'contact_support_url': 'https://t.me/quantdinger',
-    'contact_feature_request_url': 'https://github.com/brokermr810/QuantDinger/issues',
+    'contact_feature_request_url': 'https://github.com/503496348-ops/quantdinger-pro/issues',
     'contact_live_chat_url': 'https://t.me/quantdinger',
-    'social_github': 'https://github.com/brokermr810/QuantDinger',
+    'social_github': 'https://github.com/503496348-ops/quantdinger-pro',
     'social_x': 'https://x.com/quantdinger_en',
     'social_discord': 'https://discord.com/invite/tyx5B6TChr',
     'social_telegram': 'https://t.me/quantdinger',
@@ -1780,7 +1780,7 @@ def get_brand_config():
     label entirely from backend ENV vars so operators can rebrand a deployment
     by editing ``.env`` (or the Settings page) — no frontend rebuild required.
 
-    Empty ENV values fall back to the bundled QuantDinger defaults so a fresh
+    Empty ENV values fall back to the bundled 深度方略-Pro defaults so a fresh
     install still ships with working links instead of blanks.
     """
     social_specs = [

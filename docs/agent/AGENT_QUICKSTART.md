@@ -1,6 +1,6 @@
-# Agent Quickstart — using QuantDinger from an AI agent
+# Agent Quickstart — using 深度方略-Pro from an AI agent
 
-This quickstart shows how to drive the QuantDinger Agent Gateway
+This quickstart shows how to drive the 深度方略-Pro Agent Gateway
 (`/api/agent/v1`) from any AI / automation client. It assumes you already
 have the stack running (see the root `README.md`) and admin credentials.
 

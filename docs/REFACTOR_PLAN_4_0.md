@@ -1,4 +1,4 @@
-# QuantDinger 4.0 Codebase Stabilization Plan
+# 深度方略-Pro 4.0 Codebase Stabilization Plan
 
 This plan is for a cleanup and refactor pass that preserves all 4.0 product features.
 The goal is not to remove capabilities; the goal is to make the backend easier to

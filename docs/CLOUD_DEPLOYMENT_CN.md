@@ -1,6 +1,6 @@
-# QuantDinger 云服务器部署指南
+# 深度方略-Pro 云服务器部署指南
 
-本文面向生产/准生产环境，使用云服务器 + Docker Compose 部署 QuantDinger，并补充域名、HTTPS、反向代理与前后端分离说明。
+本文面向生产/准生产环境，使用云服务器 + Docker Compose 部署 深度方略-Pro，并补充域名、HTTPS、反向代理与前后端分离说明。
 
 ## 推荐架构
 
@@ -57,8 +57,8 @@ docker compose version
 ## 3. 拉取项目
 
 ```bash
-git clone https://github.com/brokermr810/QuantDinger.git
-cd QuantDinger
+git clone https://github.com/503496348-ops/quantdinger-pro.git
+cd 深度方略-Pro
 ```
 
 ## 4. 配置后端 `.env`
@@ -224,7 +224,7 @@ https://app.example.com
 
 原因：
 
-- 前端以预构建镜像（`ghcr.io/brokermr810/quantdinger-frontend`）方式拉取，无需本地构建
+- 前端以预构建镜像（`ghcr.io/503496348-ops/quantdinger-frontend`）方式拉取，无需本地构建
 - 前端容器内部已把 `/api/*` 代理到 Docker 网络中的 `backend:5000`
 - 用户只需要维护一个域名和一套 HTTPS
 
@@ -362,10 +362,10 @@ docker-compose restart frontend
 
 ### 4. `docker compose up` 拉不到 `quantdinger-frontend`
 
-前端镜像托管在 GHCR（`ghcr.io/brokermr810/quantdinger-frontend`）。若拉取失败：
+前端镜像托管在 GHCR（`ghcr.io/503496348-ops/quantdinger-frontend`）。若拉取失败：
 
 ```bash
-docker pull ghcr.io/brokermr810/quantdinger-frontend:latest
+docker pull ghcr.io/503496348-ops/quantdinger-frontend:latest
 ```
 
 常见原因：

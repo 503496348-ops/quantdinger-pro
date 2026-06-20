@@ -1,4 +1,4 @@
-# QuantDinger Cloud Server Deployment Guide
+# 深度方略-Pro Cloud Server Deployment Guide
 
 This guide covers production-style deployment on a cloud server with Docker Compose, domain setup, HTTPS, reverse proxy, and frontend/backend separation options.
 
@@ -57,8 +57,8 @@ If Docker Hub is slow or blocked in your network, you can switch image source la
 ## 3. Clone the Project
 
 ```bash
-git clone https://github.com/brokermr810/QuantDinger.git
-cd QuantDinger
+git clone https://github.com/503496348-ops/quantdinger-pro.git
+cd 深度方略-Pro
 ```
 
 ## 4. Configure `backend_api_python/.env`
@@ -224,7 +224,7 @@ This is the recommended mode for the open-source edition.
 
 Why:
 
-- The frontend is pulled as a prebuilt image (`ghcr.io/brokermr810/quantdinger-frontend`) — no local build
+- The frontend is pulled as a prebuilt image (`ghcr.io/503496348-ops/quantdinger-frontend`) — no local build
 - The frontend container already proxies `/api/*` to `backend:5000` inside Docker
 - Only one public domain and one TLS configuration are needed
 
@@ -362,10 +362,10 @@ docker-compose restart frontend
 
 ### 4. `docker compose up` fails to pull `quantdinger-frontend`
 
-The frontend image lives on GHCR (`ghcr.io/brokermr810/quantdinger-frontend`). If the pull fails:
+The frontend image lives on GHCR (`ghcr.io/503496348-ops/quantdinger-frontend`). If the pull fails:
 
 ```bash
-docker pull ghcr.io/brokermr810/quantdinger-frontend:latest
+docker pull ghcr.io/503496348-ops/quantdinger-frontend:latest
 ```
 
 Common causes:

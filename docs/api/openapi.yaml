@@ -1,12 +1,12 @@
 info:
-  description: 'Human-facing REST API for QuantDinger. Agent integrations use `/api/agent/v1`
+  description: 'Human-facing REST API for 深度方略-Pro. Agent integrations use `/api/agent/v1`
     — see `docs/agent/agent-openapi.json`. Conventions: `docs/API_CONVENTIONS.md`.'
   contact:
-    name: QuantDinger
-    url: https://github.com/brokermr810/quantdinger
+    name: 深度方略-Pro
+    url: https://github.com/503496348-ops/quantdinger
   license:
     name: See repository LICENSE
-  title: QuantDinger Web API
+  title: 深度方略-Pro Web API
   version: 1.0.0
 components:
   securitySchemes:
@@ -128,7 +128,7 @@ components:
       properties:
         name:
           type: string
-          example: QuantDinger Python API
+          example: 深度方略-Pro Python API
         version:
           type: string
           example: 3.0.23
@@ -3008,7 +3008,7 @@ paths:
         by editing ``.env`` (or the Settings page) — no frontend rebuild required.
 
 
-        Empty ENV values fall back to the bundled QuantDinger defaults so a fresh
+        Empty ENV values fall back to the bundled 深度方略-Pro defaults so a fresh
 
         install still ships with working links instead of blanks.'
       tags:

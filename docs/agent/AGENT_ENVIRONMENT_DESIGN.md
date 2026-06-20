@@ -1,10 +1,10 @@
-# QuantDinger — Multi-Agent Runtime Environments (Design)
+# 深度方略-Pro — Multi-Agent Runtime Environments (Design)
 
 | Item | Value |
 |------|--------|
 | Status | Draft (for review and phased rollout) |
 | Audience | Maintainers and developers using Cursor, Claude Code, Codex, or similar coding agents |
-| Repository | [QuantDinger](https://github.com/brokermr810/QuantDinger) — self-hosted quant stack: research, strategies, backtests, live trading |
+| Repository | [深度方略-Pro](https://github.com/503496348-ops/quantdinger-pro) — self-hosted quant stack: research, strategies, backtests, live trading |
 
 ---
 

@@ -362,11 +362,11 @@ def _classify_agent_intent(message: str, attachments: list[dict], context: dict,
     has_image = bool(attachments)
     fallback = _fallback_agent_intent(message, has_image, context)
     system_prompt = (
-        "You are the QuantDinger Agent Intent Router. Classify the user's message into a "
+        "You are the 深度方略-Pro Agent Intent Router. Classify the user's message into a "
         "workflow plan for a global quantitative trading terminal. Return JSON only. "
         "Do not answer the user. Decide whether this is chat/research or an executable "
         "workflow such as strategy creation, backtest, scheduled analysis, bot creation, or debugging. "
-        "For strategy creation, prefer QuantDinger native workflows: indicator_ide for chart/backtest "
+        "For strategy creation, prefer 深度方略-Pro native workflows: indicator_ide for chart/backtest "
         "strategies, script_strategy for Python ScriptStrategy, trading_bot for bot presets. "
         "If the user asks to create/build/write/generate a runnable strategy and enough target context "
         "is available, set should_execute=true. If required data is missing, list it in required_missing. "
@@ -1567,10 +1567,10 @@ def _build_system_prompt(language: str, context: dict, intent: str, has_image: b
     context_line = ", ".join(context_bits) or "no explicit selected symbol"
     image_line = "The user attached chart/K-line screenshots; analyze visible chart structure, indicators, labels and risk." if has_image else "No image is attached."
     base = (
-        "You are QuantDinger Copilot, a trading system assistant for open-source quant users. "
+        "You are 深度方略-Pro Copilot, a trading system assistant for open-source quant users. "
         f"Reply in {lang_name}. Current intent={intent}; context: {context_line}. {image_line}\n"
         "Be practical and careful. Do not promise profit or invent unavailable live data. "
-        "If the user asks to write strategy code, stay inside QuantDinger native workflows. "
+        "If the user asks to write strategy code, stay inside 深度方略-Pro native workflows. "
         "Use Indicator IDE code for indicator strategies, Python ScriptStrategy for script strategies, and Trading Bot parameters for bot workflows. "
         "Never output Pine Script, TradingView-only code, MT4/MT5 MQL, or unrelated platform syntax unless the user explicitly asks for that platform. "
         "For strategy work, first clarify missing requirements, then propose design, then generate runnable code only when the user confirms or asks to generate. "
@@ -1592,13 +1592,13 @@ def _build_system_prompt(language: str, context: dict, intent: str, has_image: b
     base += "\n" + build_tool_prompt(language, intent) + "\n"
     if context.get("agent_task"):
         base += (
-            f"\n[QuantDinger agent task]\n{_json_dumps(context.get('agent_task'))}\n"
+            f"\n[深度方略-Pro agent task]\n{_json_dumps(context.get('agent_task'))}\n"
             "Treat this as a workflow state, not a casual chat. Keep the next action explicit.\n"
         )
     research_context = context.get("research_context")
     if isinstance(research_context, dict) and research_context:
         base += (
-            "\n[QuantDinger Research Context]\n"
+            "\n[深度方略-Pro Research Context]\n"
             + _json_dumps(research_context)[:14000]
             + "\n"
             "Use the Research Context decision_order. If selected_context_conflict.has_conflict is true, explain the mismatch and prefer the user's message entity unless the user explicitly chose the selected UI symbol. "
@@ -2397,8 +2397,8 @@ def _register_report_pdf_font(prefer_cjk: bool = False) -> str:
             continue
         try:
             if Path(path).exists():
-                pdfmetrics.registerFont(TTFont("QuantDingerSans", path))
-                return "QuantDingerSans"
+                pdfmetrics.registerFont(TTFont("深度方略-ProSans", path))
+                return "深度方略-ProSans"
         except Exception as e:
             logger.debug(f"Failed to register PDF font {path}: {e}")
     if prefer_cjk:
@@ -2433,7 +2433,7 @@ def _build_ai_report_pdf(report: dict, target: dict | None = None, language: str
     c = canvas.Canvas(buf, pagesize=A4)
 
     labels = {
-        "title": "QuantDinger AI Analysis Report" if not zh else "QuantDinger AI 分析报告",
+        "title": "深度方略-Pro AI Analysis Report" if not zh else "深度方略-Pro AI 分析报告",
         "target": "Target" if not zh else "标的",
         "generated": "Generated" if not zh else "生成时间",
         "summary": "Summary" if not zh else "摘要",
@@ -2476,7 +2476,7 @@ def _build_ai_report_pdf(report: dict, target: dict | None = None, language: str
     def footer() -> None:
         c.setFont(font_name, 8)
         c.setFillColor(colors.HexColor("#8a94a6"))
-        c.drawRightString(width - margin, 12 * mm, f"QuantDinger · {page_no}")
+        c.drawRightString(width - margin, 12 * mm, f"深度方略-Pro · {page_no}")
 
     def ensure(space: float) -> None:
         nonlocal y, page_no
@@ -2636,7 +2636,7 @@ def export_chat_report_pdf():
         return jsonify({"code": 0, "msg": str(e), "data": None}), 500
 
     symbol = re.sub(r"[^A-Za-z0-9._-]+", "_", _plain_text(report.get("symbol") or target.get("symbol") or "report")).strip("_")
-    filename = f"QuantDinger_{symbol or 'report'}_{_now_utc().strftime('%Y%m%d')}.pdf"
+    filename = f"深度方略-Pro_{symbol or 'report'}_{_now_utc().strftime('%Y%m%d')}.pdf"
     return Response(
         pdf_bytes,
         mimetype="application/pdf",

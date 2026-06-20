@@ -1,5 +1,5 @@
 """
-QuantDinger Python API entrypoint.
+深度方略-Pro Python API entrypoint.
 """
 import os
 import sys
@@ -104,7 +104,7 @@ app = create_app()
 def main():
     """启动应用"""
     # Keep startup messages ASCII-only and short.
-    print("QuantDinger Python API v2.2.2")
+    print("深度方略-Pro Python API v2.2.2")
     
     # ========== Critical Security Check for SECRET_KEY ==========
     # In production (DEBUG=False), the SECRET_KEY MUST NOT use the default example value.

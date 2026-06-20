@@ -1,4 +1,4 @@
-# QuantDinger — Development Guide
+# 深度方略-Pro — Development Guide
 
 ## Prerequisites
 
@@ -6,7 +6,7 @@
 |------|---------|-------|
 | Docker & Docker Compose | 20+ | required for the default setup |
 | Python | 3.10+ | only if running backend outside Docker |
-| Node.js | 18+ | only if you maintain the private QuantDinger-Vue repo |
+| Node.js | 18+ | only if you maintain the private 深度方略-Pro-Vue repo |
 
 ## Quick Start (Docker)
 
@@ -73,15 +73,15 @@ The dev server starts on `http://localhost:5000` with auto-reload.
 
 ## Frontend (private Vue repository)
 
-The open-source tree **does not** contain Vue source or build artefacts. UI work happens in the private **QuantDinger-Vue** repo. Releases are fully automated:
+The open-source tree **does not** contain Vue source or build artefacts. UI work happens in the private **深度方略-Pro-Vue** repo. Releases are fully automated:
 
 ```bash
-# In QuantDinger-Vue
+# In 深度方略-Pro-Vue
 git tag v3.0.9
 git push origin v3.0.9
 ```
 
-The `release-frontend.yml` workflow there builds `linux/amd64 + linux/arm64` images via buildx and pushes them to `ghcr.io/brokermr810/quantdinger-frontend`, tagged with the semver value, `{major}.{minor}`, and `latest`.
+The `release-frontend.yml` workflow there builds `linux/amd64 + linux/arm64` images via buildx and pushes them to `ghcr.io/503496348-ops/quantdinger-frontend`, tagged with the semver value, `{major}.{minor}`, and `latest`.
 
 This repo's `docker-compose.yml` (and `docker-compose.ghcr.yml`) references that image by default. To pin a version while testing:
 
@@ -103,19 +103,19 @@ The container reads `BACKEND_URL` at start time and substitutes it into the ngin
 
 ### Building frontend from local source
 
-For iterating on Vue source (theme tweaks, debugging, customised UI), drop the source into the gitignored `./QuantDinger-Vue/` slot at the repo root and layer the `docker-compose.build.yml` override on top. The main `docker-compose.yml` only declares `image:` for frontend (so users who only pull never need the directory to exist); the override file adds the `build:` block:
+For iterating on Vue source (theme tweaks, debugging, customised UI), drop the source into the gitignored `./深度方略-Pro-Vue/` slot at the repo root and layer the `docker-compose.build.yml` override on top. The main `docker-compose.yml` only declares `image:` for frontend (so users who only pull never need the directory to exist); the override file adds the `build:` block:
 
 ```bash
-# Expected layout — clone QuantDinger-Vue into ./QuantDinger-Vue/ at this repo root:
-#   QuantDinger/
-#     QuantDinger-Vue/                <- gitignored; clone goes here
+# Expected layout — clone 深度方略-Pro-Vue into ./深度方略-Pro-Vue/ at this repo root:
+#   深度方略-Pro/
+#     深度方略-Pro-Vue/                <- gitignored; clone goes here
 #     backend_api_python/
 #     docker-compose.yml
 #     docker-compose.build.yml        <- enables local frontend build
 
-git clone https://github.com/brokermr810/QuantDinger-Vue.git QuantDinger-Vue
+git clone https://github.com/503496348-ops/quantdinger-pro-Vue.git 深度方略-Pro-Vue
 
-# Build frontend from ./QuantDinger-Vue, pull everything else:
+# Build frontend from ./深度方略-Pro-Vue, pull everything else:
 docker compose -f docker-compose.yml -f docker-compose.build.yml up -d --build
 
 # Rebuild after editing Vue source:
@@ -129,13 +129,13 @@ Tip: drop `COMPOSE_FILE=docker-compose.yml:docker-compose.build.yml` into your r
 
 Key behaviour:
 
-- **Without the override**: Compose pulls `ghcr.io/.../quantdinger-frontend:<tag>` as usual; `./QuantDinger-Vue/` does not need to exist.
-- **With the override**: Compose builds from `./QuantDinger-Vue/` (or `FRONTEND_SRC_PATH` if set) and tags the result with whatever `FRONTEND_TAG` / `IMAGE_TAG` resolves to. The locally built image then satisfies plain `docker compose up` for subsequent runs until you `docker compose pull frontend` to overwrite it.
+- **Without the override**: Compose pulls `ghcr.io/.../quantdinger-frontend:<tag>` as usual; `./深度方略-Pro-Vue/` does not need to exist.
+- **With the override**: Compose builds from `./深度方略-Pro-Vue/` (or `FRONTEND_SRC_PATH` if set) and tags the result with whatever `FRONTEND_TAG` / `IMAGE_TAG` resolves to. The locally built image then satisfies plain `docker compose up` for subsequent runs until you `docker compose pull frontend` to overwrite it.
 
-Source path override (keep the Vue clone somewhere else than `./QuantDinger-Vue/`):
+Source path override (keep the Vue clone somewhere else than `./深度方略-Pro-Vue/`):
 
 ```bash
-FRONTEND_SRC_PATH=/abs/path/to/QuantDinger-Vue \
+FRONTEND_SRC_PATH=/abs/path/to/深度方略-Pro-Vue \
   docker compose -f docker-compose.yml -f docker-compose.build.yml up -d --build
 ```
 

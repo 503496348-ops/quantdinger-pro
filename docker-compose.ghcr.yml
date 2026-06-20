@@ -1,4 +1,4 @@
-# QuantDinger Docker Compose - GHCR prebuilt images (zero-repo deploy)
+# 深度方略-Pro Docker Compose - GHCR prebuilt images (zero-repo deploy)
 #
 # Pulls both backend and frontend images from GitHub Container Registry. The
 # repository does NOT need to be cloned - only this file (plus a backend.env
@@ -6,8 +6,8 @@
 #
 # Minimal install (Linux / macOS):
 #
-#   curl -O https://raw.githubusercontent.com/brokermr810/QuantDinger/main/docker-compose.ghcr.yml
-#   curl -o backend.env https://raw.githubusercontent.com/brokermr810/QuantDinger/main/backend_api_python/env.example
+#   curl -O https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/docker-compose.ghcr.yml
+#   curl -o backend.env https://raw.githubusercontent.com/503496348-ops/quantdinger-pro/main/backend_api_python/env.example
 #   # Edit backend.env and set ADMIN_USER / ADMIN_PASSWORD before first start.
 #   docker compose -f docker-compose.ghcr.yml up -d
 #   # open http://localhost:8888  (login with your configured admin account)
@@ -26,8 +26,8 @@
 #   IMAGE_TAG       - unified tag for backend AND frontend  (optional; see per-side defaults below)
 #   BACKEND_TAG     - per-side override: pins backend only  (default: $IMAGE_TAG)
 #   FRONTEND_TAG    - per-side override: pins frontend only (default: $IMAGE_TAG)
-#   BACKEND_IMAGE   - backend image path  (default: ghcr.io/brokermr810/quantdinger-backend)
-#   FRONTEND_IMAGE  - frontend image path (default: ghcr.io/brokermr810/quantdinger-frontend)
+#   BACKEND_IMAGE   - backend image path  (default: ghcr.io/503496348-ops/quantdinger-backend)
+#   FRONTEND_IMAGE  - frontend image path (default: ghcr.io/503496348-ops/quantdinger-frontend)
 #   IMAGE_PREFIX    - postgres/redis registry prefix (e.g. docker.m.daocloud.io/library/)
 #
 # Normal use: set IMAGE_TAG once and both services move in lockstep.
@@ -80,7 +80,7 @@ services:
 
   backend:
     # Tag resolution: BACKEND_TAG > IMAGE_TAG > latest. See header comment.
-    image: ${BACKEND_IMAGE:-ghcr.io/brokermr810/quantdinger-backend}:${BACKEND_TAG:-${IMAGE_TAG:-latest}}
+    image: ${BACKEND_IMAGE:-ghcr.io/503496348-ops/quantdinger-backend}:${BACKEND_TAG:-${IMAGE_TAG:-latest}}
     pull_policy: always
     container_name: quantdinger-backend
     restart: unless-stopped
@@ -129,7 +129,7 @@ services:
 
   frontend:
     # Tag resolution: FRONTEND_TAG > IMAGE_TAG > latest. See header comment.
-    image: ${FRONTEND_IMAGE:-ghcr.io/brokermr810/quantdinger-frontend}:${FRONTEND_TAG:-${IMAGE_TAG:-latest}}
+    image: ${FRONTEND_IMAGE:-ghcr.io/503496348-ops/quantdinger-frontend}:${FRONTEND_TAG:-${IMAGE_TAG:-latest}}
     pull_policy: always
     container_name: quantdinger-frontend
     restart: unless-stopped

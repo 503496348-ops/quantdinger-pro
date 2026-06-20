@@ -1,6 +1,6 @@
-# QuantDinger Python API (backend)
+# 深度方略-Pro Python API (backend)
 
-Flask-based backend for QuantDinger: market data, indicators, AI analysis, backtesting, and a strategy runtime with multi-user support.
+Flask-based backend for 深度方略-Pro: market data, indicators, AI analysis, backtesting, and a strategy runtime with multi-user support.
 
 ## What you get
 
@@ -230,7 +230,7 @@ POST /api/fast-analysis/feedback   - User feedback on analysis
 
 Set `ADANOS_API_KEY` to enable optional US stock sentiment enrichment from the
 Adanos Market Sentiment API. If the key is not configured, the endpoint returns
-`enabled=false` and the rest of QuantDinger continues to work normally.
+`enabled=false` and the rest of 深度方略-Pro continues to work normally.
 
 ```bash
 ADANOS_API_KEY=your_adanos_key
@@ -253,7 +253,7 @@ The response normalizes common compare fields across sources, including
 
 The global-market economic calendar is free-first. By default it uses the
 no-key AkShare/WallstreetCN calendar fallback. If you configure
-`TRADING_ECONOMICS_CLIENT` and `TRADING_ECONOMICS_KEY`, QuantDinger will try
+`TRADING_ECONOMICS_CLIENT` and `TRADING_ECONOMICS_KEY`, 深度方略-Pro will try
 Trading Economics as the official international calendar provider before
 falling back. Finnhub paid-only calendar and social-sentiment endpoints are
 skipped by default through `FINNHUB_FREE_ONLY=true`.

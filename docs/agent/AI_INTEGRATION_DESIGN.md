@@ -1,13 +1,13 @@
-# QuantDinger — AI / Agent Integration (Design)
+# 深度方略-Pro — AI / Agent Integration (Design)
 
 | Item | Value |
 |------|--------|
 | Status | Draft (for review and phased rollout) |
-| Audience | Maintainers; integrators wiring external AI agents into QuantDinger |
+| Audience | Maintainers; integrators wiring external AI agents into 深度方略-Pro |
 | Depends on | [AGENT_ENVIRONMENT_DESIGN.md](AGENT_ENVIRONMENT_DESIGN.md) — three-layer contracts |
-| Repository | [QuantDinger](https://github.com/brokermr810/QuantDinger) |
+| Repository | [深度方略-Pro](https://github.com/503496348-ops/quantdinger-pro) |
 
-> Companion to the multi-agent runtime design. That doc explains how *coding* agents work **inside the repo**. **This doc** explains how external and embedded **AI agents** consume QuantDinger as a **product** — research, strategy, backtest, and (carefully) execution.
+> Companion to the multi-agent runtime design. That doc explains how *coding* agents work **inside the repo**. **This doc** explains how external and embedded **AI agents** consume 深度方略-Pro as a **product** — research, strategy, backtest, and (carefully) execution.
 
 ---
 
@@ -32,7 +32,7 @@
 
 | Persona | Example | Primary needs |
 |---------|---------|---------------|
-| **P1 Human trader** (existing) | QuantDinger user in browser | UI + REST + JWT session |
+| **P1 Human trader** (existing) | 深度方略-Pro user in browser | UI + REST + JWT session |
 | **P2 In-product AI assistant** (existing) | `ai_chat` route, code-gen helpers | Same backend services, on behalf of a logged-in user |
 | **P3 External coding agent** | Cursor / Claude Code / Codex working *in the repo* | Repository contracts (covered by `AGENT_ENVIRONMENT_DESIGN.md`) |
 | **P4 External AI agent / app** *(new)* | Custom LLM workflow, MCP client, third-party automation | **Authenticated, scoped** access to research / backtest / (optional) trading |
@@ -109,7 +109,7 @@ Key decision: **the Agent Gateway is a thin layer**, not a parallel implementati
 
 ### 4.3 Identity model
 
-- A **Tenant** is the existing QuantDinger user (single-user or multi-user mode).
+- A **Tenant** is the existing 深度方略-Pro user (single-user or multi-user mode).
 - An **Agent token** belongs to a Tenant and carries:
   - `agent_id` (human-readable label, e.g. `cursor-mcp`, `strategy-bot-1`)
   - `scopes` (subset of capability classes from §3)
@@ -207,7 +207,7 @@ MCP is **additive**: REST stays the source of truth, MCP only re-shapes it for c
 
 ## 8. Deployment topologies (self-hosted vs SaaS)
 
-QuantDinger ships as a **single backend** that intentionally supports two operational topologies. The Agent Gateway code is identical in both; the differences are entirely operator-controlled environment variables and where the database lives.
+深度方略-Pro ships as a **single backend** that intentionally supports two operational topologies. The Agent Gateway code is identical in both; the differences are entirely operator-controlled environment variables and where the database lives.
 
 ### 8.1 Topologies
 
